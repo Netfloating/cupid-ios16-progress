@@ -1,0 +1,252 @@
+{
+ "kernelcache_sha256": "e6fa75598f47b5a9460a60913e2ac8e4cd6cd60eb475bb31da65b68ffbcfdad5",
+ "addresses": "original kernelcache VAs; no prelink collection slide on 20F66",
+ "classes": {
+  "IOMobileFramebufferLegacy": {
+   "bundle": "com.apple.iokit.IOMobileGraphicsFamily",
+   "size": "0x1660",
+   "vtable": "0xfffffff006def260",
+   "slots": 338,
+   "base_slots": 168,
+   "meta_class": "0xfffffff007a40540",
+   "constructor": "0xfffffff005c0dbbc",
+   "destructor": "0xfffffff005c0db88",
+   "pure_virtual": "0xfffffff00770e790",
+   "slot": {
+    "init": 21,
+    "setProperties": 44,
+    "start": 86,
+    "stop": 87,
+    "newUserClient": 141,
+    "isLayerValidForSwap": 177,
+    "record_swap_info_gated": 177,
+    "swap_submit": 178,
+    "isMainDisplay": 184,
+    "getDotPitch": 188,
+    "get_HDCP_downstream_state_gated": 190,
+    "hdcp_send_request_gated": 191,
+    "hdcp_get_reply": 192,
+    "get_protection_options_gated": 194,
+    "get_color_remap_mode": 201,
+    "supportedFrameInfo": 212,
+    "crc_notify": 213,
+    "powerstate_notify": 214,
+    "label_performance_statistics": 215,
+    "fetchASGCoeffs": 231,
+    "disp_has_no_clients_gated": 241,
+    "setSystemConsoleMode_gated": 241,
+    "swap_wait_gated": 241,
+    "getDisplayDimensions": 246,
+    "hotPlug_notify_gated": 254,
+    "get_timing_attributes_gated": 271,
+    "readDataInEDT": 278,
+    "create_default_fb_surface": 285,
+    "setDisplayRefreshProperties": 287,
+    "label_swap_layer_config": 289,
+    "reprogramDisplayWithDummySwapAPT_gated": 301,
+    "label_display_settings": 304,
+    "label_swap_info_report": 308,
+    "setActive": 311,
+    "label_canvas_resize": 319,
+    "isDevice": 323,
+    "getCurrentActiveRegions_gated": 323,
+    "updateBufferMappingCount_gated": 324,
+    "clear_up_swap_queue_gated": 330,
+    "surface_complete": 333,
+    "spinner_surface_alloc": 333,
+    "hotPlug_notify": 337
+   },
+   "method_slots": {
+    "init": [
+     21
+    ],
+    "setProperties": [
+     44
+    ],
+    "start": [
+     86
+    ],
+    "stop": [
+     87
+    ],
+    "newUserClient": [
+     141
+    ],
+    "isLayerValidForSwap": [
+     177
+    ],
+    "record_swap_info_gated": [
+     177
+    ],
+    "swap_submit": [
+     178
+    ],
+    "isMainDisplay": [
+     184
+    ],
+    "getDotPitch": [
+     188
+    ],
+    "get_HDCP_downstream_state_gated": [
+     190
+    ],
+    "hdcp_send_request_gated": [
+     191
+    ],
+    "hdcp_get_reply": [
+     192
+    ],
+    "get_protection_options_gated": [
+     194
+    ],
+    "get_color_remap_mode": [
+     201,
+     202,
+     203,
+     204,
+     205,
+     206,
+     232,
+     233
+    ],
+    "supportedFrameInfo": [
+     212
+    ],
+    "crc_notify": [
+     213
+    ],
+    "powerstate_notify": [
+     214
+    ],
+    "label_performance_statistics": [
+     215
+    ],
+    "fetchASGCoeffs": [
+     231,
+     234,
+     235,
+     236,
+     237
+    ],
+    "disp_has_no_clients_gated": [
+     241
+    ],
+    "setSystemConsoleMode_gated": [
+     241
+    ],
+    "swap_wait_gated": [
+     241
+    ],
+    "getDisplayDimensions": [
+     246
+    ],
+    "hotPlug_notify_gated": [
+     254
+    ],
+    "get_timing_attributes_gated": [
+     271
+    ],
+    "readDataInEDT": [
+     278
+    ],
+    "create_default_fb_surface": [
+     285
+    ],
+    "setDisplayRefreshProperties": [
+     287
+    ],
+    "label_swap_layer_config": [
+     289
+    ],
+    "reprogramDisplayWithDummySwapAPT_gated": [
+     301
+    ],
+    "label_display_settings": [
+     304
+    ],
+    "label_swap_info_report": [
+     308
+    ],
+    "setActive": [
+     311
+    ],
+    "label_canvas_resize": [
+     319
+    ],
+    "isDevice": [
+     323
+    ],
+    "getCurrentActiveRegions_gated": [
+     323
+    ],
+    "updateBufferMappingCount_gated": [
+     324
+    ],
+    "clear_up_swap_queue_gated": [
+     330
+    ],
+    "surface_complete": [
+     333
+    ],
+    "spinner_surface_alloc": [
+     333
+    ],
+    "hotPlug_notify": [
+     337
+    ]
+   },
+   "pure_slots": [
+    211,
+    212,
+    242,
+    243,
+    292,
+    293,
+    321,
+    322,
+    329
+   ],
+   "field": {
+    "display_width": "0x1458",
+    "display_height": "0x145c",
+    "main_display_flag_a": "0x1522",
+    "main_display_flag_b": "0x152b"
+   },
+   "field_probable": {
+    "vsync_clients": "0x1320",
+    "surface_root": "0x13a8",
+    "default_surface": "0x13c0"
+   }
+  },
+  "IOMFBSwapIORequest": {
+   "bundle": "com.apple.iokit.IOMobileGraphicsFamily",
+   "size": "0x978",
+   "vtable": "0xfffffff006dede90",
+   "slots": 16,
+   "meta_class": "0xfffffff007a3c0b0",
+   "meta_ctor": "0xfffffff005c06a44",
+   "pure_slots": []
+  },
+  "IOSurface": {
+   "bundle": "com.apple.iokit.IOSurface",
+   "size": "0x490",
+   "vtable": "0xfffffff006d859c0",
+   "slots": 16,
+   "meta_class": "0xfffffff007a19578",
+   "meta_ctor": "0xfffffff005a56e0c",
+   "pure_slots": []
+  },
+  "IOHIDDevice": {
+   "bundle": "com.apple.iokit.IOHIDFamily",
+   "size": "0xd0",
+   "vtable": "0xfffffff006cbdc90",
+   "slots": 207,
+   "meta_class": "0xfffffff007a0d8e0",
+   "meta_ctor": "0xfffffff00572fd00",
+   "pure_slots": [
+    180
+   ],
+   "base_slots": 168
+  }
+ }
+}

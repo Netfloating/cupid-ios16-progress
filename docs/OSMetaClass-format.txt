@@ -1,0 +1,143 @@
+iOS 16.5 (20F66) classic-prelink  OSMetaClass encoding  -- final map
+=====================================================================
+kernelcache: UniXNU/out/ipsw/20F66/kernelcache.decompressed
+tool:        prelink_decode.py  (subcommands: meta, metascan)
+
+1. OBJECT / ARRAY LAYOUT
+------------------------
+gMetaClass  = one OSMetaClass object per class, sizeof = 0x28:
+    +0x00 vptr  -> &X::MetaClass vtable (written by the ctor after OSMetaClass ctor)
+    +0x08 reserved (pad)
+    +0x10 superClassLink  -> &super::gMetaClass   (OSMetaClass ctor arg 2)
+    +0x18 className       -> #class-name cstring  (OSMetaClass ctor arg 0)
+    +0x20 classSize (u32) + instanceCount (u32)   (OSMetaClass ctor arg 3)
+It lives in the kext's WRITABLE __DATA (__common / __bss / __data):
+zero-filled in the file and constructed at load time.  In __PRELINK_DATA
+it is addressed directly from code, never through a stored pointer.
+
+__mod_init_func  = array of function pointers; each points to a registration
+function that builds one or more gMetaClass objects.  A function can set up
+many classes (e.g. IOSlaveProcessor: 1 entry -> 6 classes; AppleM2ScalerCSCDriver:
+110 entries -> 113 classes).  Do NOT assume 1 entry == 1 class.
+__mod_term_func  = array of destructor thunks, one per class:
+    adrp x0,&gMetaClass; b __ZN11OSMetaClassD2Ev
+These are the only "OSMetaClass arrays" in the image; the OSMetaClass
+objects themselves are separate globals, not a single struct array.
+
+2. CONSTRUCTOR ENCODING (what actually carries className / super / size)
+-----------------------------------------------------------------------
+Registration function (or the MetaClass ctor copy it calls) contains:
+
+    adrp x0,&gMetaClass ; add x0,x0,#off      ; this  (MUST be in __DATA)
+    adrp x1,#className  ; add x1,...          ; #className cstring address
+    adrp x2,page        ; ldr x2,[x2,#got]    ; &super::gMetaClass (or adrp+add)
+    mov  w3,#sizeof                           ; class size (u32)
+    bl   __stubs/__got -> OSMetaClass::OSMetaClass(char*,OSMetaClass*,u32)
+    adrp x8,&X::MetaClass_vtable ; add x8,x8,#imm
+    str  x8,[x0]                              ; gMetaClass.vptr = MetaClass vtable
+
+Validation rules used by the binder:
+  * x0 at the call must be an 8-aligned address inside the kext's writable
+    __DATA.  This rejects dead out-of-line duplicate MetaClass ctor copies
+    (they receive `this` from a caller in x0 and have no adrp to &gMetaClass)
+    and bogus kalloc_type records in __DATA_CONST.
+  * className is read as a cstring at x1 (<=96 bytes, printable).
+  * MetaClass vtable is recovered PER CALL from the adrp/add/str pair right
+    after that call; function-wide constant scans break on multi-class
+    registration functions.
+
+3. MetaClass VTABLE (X::MetaClass)
+----------------------------------
+14 slots in __DATA_CONST,__const (slot stride 8):
+    slot0   complete object dtor      (jump to stub)
+    slot1   deleting dtor             (jump to stub)
+    slot2..12 inherited OSMetaClass virtuals (fixed kernel __TEXT_EXEC addrs,
+              0xfffffff0076e3f3c/3f40/3f48/3f4c/3f50/3f78/3d6c/3f84/3f88/3f8c...)
+    slot13  alloc() const:
+              concrete: mov w1,#sizeof ; bl operator new  (returns new X)
+              abstract: mov x0,#0 ; ret                   (returns NULL)
+In LTO-built kexts (e.g. AGXG10P) all MetaClass vtables are packed together
+at the start of __const (step 0x88 = 14 slots + 3 zero qwords), while the
+instance vtables sit later.  In older kexts (IOMobileGraphicsFamily) a class
+block is: [metaClass ptr, super ptr, 0, 0, instance vtable, pad, MetaClass vt].
+
+4. INSTANCE VTABLE LOCATION
+---------------------------
+    slot2..6  = fixed kernel OSMetaClassBase virtuals (same for every class)
+    slot7     = getMetaClass()  -> tiny kext function: adrp x0,&gMetaClass;
+                add x0,x0,#off; ret   (3 insns, adrp+add+ret, no call)
+    base      = (relocation site containing that fn) - 7*8
+    length    = forward run of relocation sites whose targets lie in code
+                segments; stops at the first zero / non-code qword.
+Optional desc block: when the compiler kept the static `X::metaClass` and
+`X::superClass` pointers, they are found as
+    desc+0x00 &this_gMetaClass, desc+0x08 &super_gMetaClass,
+    desc+0x10 0, desc+0x18 0, desc+0x20 instance vtable
+`ld` dead-strips that block in many kexts; the slot7 rule works without it.
+
+5. GLOBAL RESULT (20F66)
+------------------------
+228 entries in __PRELINK_INFO; 221 real kexts parsed; 7 com.apple.kpi.* are
+pseudo-kexts with malformed headers (skipped).
+
+class records .................. 2347   (2341 distinct names; 6 baseband
+                                        names exist twice: D101 + D20 kexts)
+unique gMetaClass addresses .... 2347   (0 collisions; all in writable __DATA)
+instance vtables resolved ...... 2329 / 2347
+  slot7 == getMetaClass() ok ... 2329 / 2329  (100% of resolved vtables)
+abstract classes, no inst vtable 18
+  17 in com.apple.AGXG10P: AGX3DChannel, AGX3DChannelGen2, AGXAccelerator,
+     AGXChannel, AGXCLChannel, AGXCLChannelGen2, AGXFamilyAccelerator,
+     AGXHardwareBufferBase, AGXLegacyGart, AGXLegacySharedGartTableBacking,
+     AGXMemoryMap, AGXGart, AGXSharedGartTableBacking, AGXParameterBufferBlock,
+     AGXFastRenderTarget, AGXTAChannel, AGXTAChannelGen2
+   1 in com.apple.driver.AppleBCMWLANCore
+  (all have alloc()==NULL and their instance vtable is dead-stripped)
+other unresolved ............... 0
+
+super-class edges: 2347 total
+  -> class inside our map ..... 1275
+  -> kernel built-in class .... 1072 edges to 39 distinct gMetaClass addrs,
+     all 39 matched to kernel export symbols __ZN...gMetaClassE, e.g.
+       0xfffffff0078b5060  OSObject        x417
+       0xfffffff0078b5100  IOService       x351
+       0xfffffff0078b4bc0  IOUserClient    x134
+       0xfffffff0078b3968  IOCommand        x29
+       0xfffffff0078b4c28  IOEventSource    x24
+       0xfffffff0078b4d40  IOUserClient20  x14
+       0xfffffff0078b3878  IOCommandPool    x12
+       0xfffffff0078b2f58  OSAction         x10
+     (132 kernel gMetaClass symbols exist in total)
+
+Top kexts by class count: AppleM2ScalerCSCDriver 113, IOAccessoryManager 100,
+IO80211Family 89, AGXG10P 75, AppleARMPlatform 72, RTBuddy 64,
+AppleBCMWLANCore 62, IOAVFamily 58, AppleSPU 57, AppleAOPAudio 45.
+
+6. IOMobileGraphicsFamily (12 / 12 resolved, verified)
+------------------------------------------------------
+class                                size    gMetaClass          MetaClassVtable     slots alloc
+IOAVHandlerInternalDisplay          0x50    0xfffffff007a3bf60  0xfffffff006deb418   22   concrete
+IOMFBEvtMonTrampoline               0x18    0xfffffff007a3bf88  0xfffffff006deba08   15   concrete
+IOMobileFramebufferUserClient       0x4a0   0xfffffff007a3bfb0  0xfffffff006dec3d8  187   concrete
+IOMobileFramebuffer                 0x90    0xfffffff007a3bfd8  0xfffffff006ded568  252   abstract
+IOMobileFramebufferService          0x90    0xfffffff007a3c000  0xfffffff006deddf8  252   abstract
+IOMFBSwapIORequest                  0x978   0xfffffff007a3c0b0  0xfffffff006dedf28   16   concrete
+IOAVHandler                         0x40    0xfffffff007a3c0d8  0xfffffff006dee080   21   abstract
+InterruptEventSourceBridge          0x18    0xfffffff007a3c100  0xfffffff006dee1b0   16   concrete
+TimerEventSourceBridge              0x18    0xfffffff007a3c128  0xfffffff006dee380   15   concrete
+UPAsynchronousScheduler             0xb060  0xfffffff007a3c150  0xfffffff006dee628   17   concrete
+AppleARMParamFIFO                   0x88    0xfffffff007a3c178  0xfffffff006deec58  172   abstract
+IOMobileFramebufferLegacy           0x1660  0xfffffff007a40540  0xfffffff006defd08  338   abstract
+  Legacy: desc=0x6def240, instance vtable 0x6def260..0x6defcf0 (338 slots,
+  174 kext-owned), slot7=0xfffffff005c0dc54 (getMetaClass -> 0x7a40540),
+  super = IOMobileFramebufferService (0x7a3c000).
+
+7. TOOL
+-------
+  python3 prelink_decode.py meta <bundle-id> [--sigs] [--json] [--all]
+  python3 prelink_decode.py metascan [--json] [bundle-id ...]
+metascan prints one line per kext and global totals; --json emits the full
+class database (name, size, super_gm, gmetaclass, meta_vtable, vtable_base/end,
+slots, alloc kind).  Companion files:
+  /opt/hackios-native/tools/OSMetaClass-scan.txt   (metascan text, 230 lines)
+  /opt/hackios-native/tools/OSMetaClass-db.json    (metascan --json, 1.2 MB)

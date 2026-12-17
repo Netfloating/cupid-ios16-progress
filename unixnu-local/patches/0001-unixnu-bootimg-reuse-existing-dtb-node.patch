@@ -1,0 +1,52 @@
+diff --git a/scripts/unixnu/bootimg.py b/scripts/unixnu/bootimg.py
+index 558ca5e..cff4279 100644
+--- a/scripts/unixnu/bootimg.py
++++ b/scripts/unixnu/bootimg.py
+@@ -50,7 +50,14 @@ def patch_dtb(dtb, nodes, scratch):
+     work = scratch / 'device.dtb'
+     work.write_bytes(dtb)
+     for node in nodes:
+-        run([fdtput, '-c', work, node['path']], capture=True)
++        # A live/ABL-merged FDT may already contain the board node. fdtput -c
++        # fails with FDT_ERR_EXISTS in that case; reuse it instead of treating
++        # the richer tree as invalid.
++        try:
++            run([fdtput, '-c', work, node['path']], capture=True)
++        except Error as error:
++            if 'FDT_ERR_EXISTS' not in str(error):
++                raise
+         for prop in node.get('props', []):
+             values = prop['value'] if isinstance(prop['value'], list) else [prop['value']]
+             run([fdtput, '-t', prop.get('type', 's'), work, node['path'], prop['name'], *[str(v) for v in values]], capture=True)
+diff --git a/scripts/unixnu/test_boot_template.py b/scripts/unixnu/test_boot_template.py
+index 413331e..cd8f44b 100644
+--- a/scripts/unixnu/test_boot_template.py
++++ b/scripts/unixnu/test_boot_template.py
+@@ -115,6 +115,27 @@ class BootTemplate(unittest.TestCase):
+                     with self.subTest(dtb=dtb), self.assertRaisesRegex(Error, r'device tree \(--dtb\) not found'):
+                         bootimg.build(ctx, root, source, dtb)
+ 
++    def test_patch_dtb_reuses_an_existing_board_node(self):
++        calls = []
++
++        def fake_run(command, **kwargs):
++            calls.append(command)
++            if '-c' in command:
++                raise Error('/usr/bin/fdtput failed (1): Error at \'splash_region\': FDT_ERR_EXISTS')
++            if command[0] == 'fdtget':
++                return 'cont_splash_region'
++            return ''
++
++        nodes = [{'path': '/reserved-memory/splash_region',
++                  'props': [{'name': 'label', 'type': 's', 'value': 'cont_splash_region'}]}]
++        with tempfile.TemporaryDirectory() as directory, \
++             patch.object(bootimg, 'tool', side_effect=lambda name, *args: name), \
++             patch.object(bootimg, 'run', side_effect=fake_run):
++            result = bootimg.patch_dtb(b'DTB', nodes, Path(directory))
++        self.assertEqual(result, b'DTB')
++        self.assertTrue(any('-c' in command for command in calls))
++        self.assertTrue(any(command[0] == 'fdtget' for command in calls))
++
+     def test_bootimg_device_tree_option_precedence(self):
+         with tempfile.TemporaryDirectory() as directory:
+             root = Path(directory)

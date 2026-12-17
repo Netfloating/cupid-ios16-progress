@@ -1,0 +1,61 @@
+kext com.apple.iokit.IOMobileGraphicsFamily: 183 stubs, 1 OSMetaClass-ctor stub(s), 12 ctor call sites, 12 class record(s), 12 with vtable
+
+IOAVHandlerInternalDisplay  size=0x50  super_gm=0xfffffff007a3c0d8
+  gMetaClass=0xfffffff007a3bf60  MetaClassVtable=0xfffffff006deb418  ctor=0xfffffff005bf71cc
+  desc=0xfffffff006deb330  INSTANCE VTABLE 0xfffffff006deb350..0xfffffff006deb400  slots=22  own(kext)=12  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005bf7224)
+  own slots: [0]0xfffffff005bf710c, [1]0xfffffff005bf7140, [7]0xfffffff005bf71b4, [13]0xfffffff005c08008, [14]0xfffffff005c07894, [15]0xfffffff005bf7308, [16]0xfffffff005bf75bc, [17]0xfffffff005bf7d14, [18]0xfffffff005bf74ac, [19]0xfffffff005bf7528, [20]0xfffffff005c07bcc, [21]0xfffffff005bf7328
+
+IOMFBEvtMonTrampoline  size=0x18  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3bf88  MetaClassVtable=0xfffffff006deba08  ctor=0xfffffff005bfb0b0
+  desc=0xfffffff006deb958  INSTANCE VTABLE 0xfffffff006deb978..0xfffffff006deb9f0  slots=15  own(kext)=3  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005bfb108)
+  own slots: [0]0xfffffff005bfaff0, [1]0xfffffff005bfb024, [7]0xfffffff005bfb098
+
+IOMobileFramebufferUserClient  size=0x4a0  super_gm=0xfffffff0078b4bc0
+  gMetaClass=0xfffffff007a3bfb0  MetaClassVtable=0xfffffff006dec3d8  ctor=0xfffffff005bff188
+  desc=0xfffffff006debdc8  INSTANCE VTABLE 0xfffffff006debde8..0xfffffff006dec3c0  slots=187  own(kext)=10  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005bff1e0)
+  own slots: [0]0xfffffff005bff0c8, [1]0xfffffff005bff0fc, [7]0xfffffff005bff170, [14]0xfffffff005bff5c8, [86]0xfffffff005bff5f8, [87]0xfffffff005bff71c, [168]0xfffffff005c012a0, [172]0xfffffff005bffcb8, [175]0xfffffff005c0018c, [186]0xfffffff005bff494
+
+IOMobileFramebuffer  size=0x90  super_gm=0xfffffff0078b5100
+  gMetaClass=0xfffffff007a3bfd8  MetaClassVtable=0xfffffff006ded568  ctor=0xfffffff005c03724
+  desc=0xfffffff006decd50  INSTANCE VTABLE 0xfffffff006decd70..0xfffffff006ded550  slots=252  own(kext)=10  slot7=getMetaClass  alloc=slot13:abstract(0xfffffff005c0377c)
+  own slots: [0]0xfffffff005c036ec, [1]0xfffffff005c03700, [7]0xfffffff005c0370c, [168]0xfffffff005c03a4c, [172]0xfffffff005c03a64, [225]0xfffffff005c03a74, [248]0xfffffff005c03a9c, [249]0xfffffff005c03ab0, [250]0xfffffff005c03ac4, [251]0xfffffff005c03ae0
+
+IOMobileFramebufferService  size=0x90  super_gm=0xfffffff007a3bfd8
+  gMetaClass=0xfffffff007a3c000  MetaClassVtable=0xfffffff006deddf8  ctor=0xfffffff005c03924
+  desc=0xfffffff006ded5e0  INSTANCE VTABLE 0xfffffff006ded600..0xfffffff006dedde0  slots=252  own(kext)=10  slot7=getMetaClass  alloc=slot13:abstract(0xfffffff005c0397c)
+  own slots: [0]0xfffffff005c038ec, [1]0xfffffff005c03900, [7]0xfffffff005c0390c, [168]0xfffffff005c03a4c, [172]0xfffffff005c03a64, [225]0xfffffff005c03a74, [248]0xfffffff005c03a9c, [249]0xfffffff005c03ab0, [250]0xfffffff005c03ac4, [251]0xfffffff005c03ae0
+
+IOMFBSwapIORequest  size=0x978  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3c0b0  MetaClassVtable=0xfffffff006dedf28  ctor=0xfffffff005c06a44
+  desc=0xfffffff006dede70  INSTANCE VTABLE 0xfffffff006dede90..0xfffffff006dedf10  slots=16  own(kext)=6  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005c06a9c)
+  own slots: [0]0xfffffff005c06984, [1]0xfffffff005c069b8, [7]0xfffffff005c06a2c, [13]0xfffffff005c06c14, [14]0xfffffff005c06cdc, [15]0xfffffff005c06c2c
+
+IOAVHandler  size=0x40  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3c0d8  MetaClassVtable=0xfffffff006dee080  ctor=0xfffffff005c07348
+  desc=0xfffffff006dedfa0  INSTANCE VTABLE 0xfffffff006dedfc0..0xfffffff006dee068  slots=21  own(kext)=7  slot7=getMetaClass  alloc=slot13:abstract(0xfffffff005c073a0)
+  own slots: [0]0xfffffff005c07310, [1]0xfffffff005c07324, [7]0xfffffff005c07330, [13]0xfffffff005c08008, [14]0xfffffff005c07894, [15]0xfffffff005c07414, [20]0xfffffff005c07bcc
+
+InterruptEventSourceBridge  size=0x18  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3c100  MetaClassVtable=0xfffffff006dee1b0  ctor=0xfffffff005c0828c
+  desc=0xfffffff006dee0f8  INSTANCE VTABLE 0xfffffff006dee118..0xfffffff006dee198  slots=16  own(kext)=6  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005c082e4)
+  own slots: [0]0xfffffff005c081cc, [1]0xfffffff005c08200, [7]0xfffffff005c08274, [13]0xfffffff005c093b4, [14]0xfffffff005c093cc, [15]0xfffffff005c09438
+
+TimerEventSourceBridge  size=0x18  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3c128  MetaClassVtable=0xfffffff006dee380  ctor=0xfffffff005c08e18
+  desc=0xfffffff006dee2d0  INSTANCE VTABLE 0xfffffff006dee2f0..0xfffffff006dee368  slots=15  own(kext)=5  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005c08e70)
+  own slots: [0]0xfffffff005c08d58, [1]0xfffffff005c08d8c, [7]0xfffffff005c08e00, [13]0xfffffff005c0968c, [14]0xfffffff005c096c0
+
+UPAsynchronousScheduler  size=0xb060  super_gm=0xfffffff0078b5060
+  gMetaClass=0xfffffff007a3c150  MetaClassVtable=0xfffffff006dee628  ctor=0xfffffff005c0b4e4
+  desc=0xfffffff006dee550  INSTANCE VTABLE 0xfffffff006dee570..0xfffffff006dee5f8  slots=17  own(kext)=6  slot7=getMetaClass  alloc=slot13:concrete(0xfffffff005c0b53c)
+  own slots: [0]0xfffffff005c0b424, [1]0xfffffff005c0b458, [7]0xfffffff005c0b4cc, [14]0xfffffff005c0cfac, [15]0xfffffff005c0cd14, [16]0xfffffff005c0d270
+
+AppleARMParamFIFO  size=0x88  super_gm=0xfffffff0078b5100
+  gMetaClass=0xfffffff007a3c178  MetaClassVtable=0xfffffff006deec58  ctor=0xfffffff005c0d6cc
+  desc=0xfffffff006dee6c0  INSTANCE VTABLE 0xfffffff006dee6e0..0xfffffff006deec40  slots=172  own(kext)=4  slot7=getMetaClass  alloc=slot13:abstract(0xfffffff005c0d724)
+  own slots: [0]0xfffffff005c0d694, [1]0xfffffff005c0d6a8, [7]0xfffffff005c0d6b4, [86]0xfffffff005c0d798
+
+IOMobileFramebufferLegacy  size=0x1660  super_gm=0xfffffff007a3c000
+  gMetaClass=0xfffffff007a40540  MetaClassVtable=0xfffffff006defd08  ctor=0xfffffff005c0dc6c
+  desc=0xfffffff006def240  INSTANCE VTABLE 0xfffffff006def260..0xfffffff006defcf0  slots=338  own(kext)=174  slot7=getMetaClass  alloc=slot13:abstract(0xfffffff005c0dcc4)
+  own slots: [0]0xfffffff005c0dc34, [1]0xfffffff005c0dc48, [7]0xfffffff005c0dc54, [14]0xfffffff005c0e614, [21]0xfffffff005c0e404, [44]0xfffffff005c19abc, [79]0xfffffff005c128a8, [85]0xfffffff005c0e644, [86]0xfffffff005c0e8cc, [87]0xfffffff005c0fff4, [111]0xfffffff005c142bc, [141]0xfffffff005c10840, [155]0xfffffff005c1e390, [168]0xfffffff005c2666c, [169]0xfffffff005c10998, [170]0xfffffff005c140dc, [171]0xfffffff005c14244, [172]0xfffffff005c14254, [173]0xfffffff005c142d4, [174]0xfffffff005c1433c, [175]0xfffffff005c19e2c, [176]0xfffffff005c150d8, [177]0xfffffff005c159d0, [178]0xfffffff005c16930, [179]0xfffffff005c196b4, [180]0xfffffff005c1f3a8, [181]0xfffffff005c1f4dc, [182]0xfffffff005c26684, [183]0xfffffff005c1e550, [184]0xfffffff005c14264, [185]0xfffffff005c1e56c, [186]0xfffffff005c1f084, [187]0xfffffff005c142f8, [188]0xfffffff005c1f128, [189]0xfffffff005c1f260, [190]0xfffffff005c1e58c, [191]0xfffffff005c1e8d4, [192]0xfffffff005c1ed98, [193]0xfffffff005c1efb8, [194]0xfffffff005c1e7a4, [195]0xfffffff005c1cd48, [196]0xfffffff005c1cd64, [197]0xfffffff005c1cd80, [198]0xfffffff005c1cf5c, [199]0xfffffff005c1cdbc, [200]0xfffffff005c1cda0, [201]0xfffffff005c1ce14, [202]0xfffffff005c1cdd8, [203]0xfffffff005c1cdf8, [204]0xfffffff005c1ce6c, [205]0xfffffff005c1ceb8, [206]0xfffffff005c1ced4, [207]0xfffffff005c1cf40, [208]0xfffffff005c1cf70, [209]0xfffffff005c1d208, [210]0xfffffff005c1b2e0, [213]0xfffffff005c1dc88, [214]0xfffffff005c1de18, [215]0xfffffff005c1e018, [216]0xfffffff005c10b7c, [217]0xfffffff005c10ddc, [218]0xfffffff005c15524, [219]0xfffffff005c257f4, [220]0xfffffff005c2580c, [221]0xfffffff005c25828, [222]0xfffffff005c26698, [223]0xfffffff005c266cc, [224]0xfffffff005c26700, [225]0xfffffff005c26734, [226]0xfffffff005c25844, [227]0xfffffff005c259f4, [228]0xfffffff005c1e498, [229]0xfffffff005c21d60, [230]0xfffffff005c2123c, [231]0xfffffff005c21274, [232]0xfffffff005c1ce34, [233]0xfffffff005c1ce50, [234]0xfffffff005c21290, [235]0xfffffff005c212b0, [236]0xfffffff005c212cc, [237]0xfffffff005c212e8, [238]0xfffffff005c21258, [239]0xfffffff005c2675c, [240]0xfffffff005c12b90, [241]0xfffffff005c12c50, [244]0xfffffff005c2677c, [245]0xfffffff005c26794, [246]0xfffffff005c267ac, [247]0xfffffff005c2681c, [248]0xfffffff005c26830, [249]0xfffffff005c26844, [250]0xfffffff005c26858, [251]0xfffffff005c26874, [252]0xfffffff005c26888, [253]0xfffffff005c1db4c, [254]0xfffffff005c1db10, [255]0xfffffff005c268a0, [256]0xfffffff005c268b8, [257]0xfffffff005c268d0, [258]0xfffffff005c268e8, [259]0xfffffff005c268f8, [260]0xfffffff005c26914, [261]0xfffffff005c26930, [262]0xfffffff005c2694c, [263]0xfffffff005c26968, [264]0xfffffff005c26984, [265]0xfffffff005c269a0, [266]0xfffffff005c269b8, [267]0xfffffff005c269d0, [268]0xfffffff005c269e8, [269]0xfffffff005c26a08, [270]0xfffffff005c26a28, [271]0xfffffff005c26a58, [272]0xfffffff005c26a88, [273]0xfffffff005c26594, [274]0xfffffff005c19e44, [275]0xfffffff005c19e5c, [276]0xfffffff005c1b2b8, [277]0xfffffff005c19e80, [278]0xfffffff005c19e98, [279]0xfffffff005c19e6c, [280]0xfffffff005c26a9c, [281]0xfffffff005c1cce4, [282]0xfffffff005c1cd10, [283]0xfffffff005c1cd2c, [284]0xfffffff005c26ac8, [285]0xfffffff005c1aa10, [286]0xfffffff005c14f34, [287]0xfffffff005c254b4, [288]0xfffffff005c26adc, [289]0xfffffff005c1f58c, [290]0xfffffff005c26af0, [291]0xfffffff005c1b2c8, [294]0xfffffff005c26b00, [295]0xfffffff005c23074, [296]0xfffffff005c234a0, [297]0xfffffff005c23188, [298]0xfffffff005c23a14, [299]0xfffffff005c23cd0, [300]0xfffffff005c2403c, [301]0xfffffff005c24314, [302]0xfffffff005c2549c, [303]0xfffffff005c21e18, [304]0xfffffff005c21e38, [305]0xfffffff005c26b14, [306]0xfffffff005c26b30, [307]0xfffffff005c26b44, [308]0xfffffff005c1fa98, [309]0xfffffff005c26b58, [310]0xfffffff005c26b70, [311]0xfffffff005c210d0, [312]0xfffffff005c26b88, [313]0xfffffff005c26b9c, [314]0xfffffff005c26bbc, [315]0xfffffff005c26bd4, [316]0xfffffff005c26bf0, [317]0xfffffff005c26c10, [318]0xfffffff005c143ec, [319]0xfffffff005c12ae8, [320]0xfffffff005c14fd4, [323]0xfffffff005c24bf4, [324]0xfffffff005c10e58, [325]0xfffffff005c26c2c, [326]0xfffffff005c26c44, [327]0xfffffff005c1d63c, [328]0xfffffff005c1e304, [330]0xfffffff005c11be8, [331]0xfffffff005c1b480, [332]0xfffffff005c1b548, [333]0xfffffff005c1b5a0, [334]0xfffffff005c26c60, [335]0xfffffff005c26c70, [336]0xfffffff005c1e1d8, [337]0xfffffff005c26c80

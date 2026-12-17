@@ -1,0 +1,341 @@
+com.apple.iokit.IOMobileGraphicsFamily :: IOMobileFramebufferLegacy  kernelcache e6fa75598f47b5a9460a60913e2ac8e4cd6cd60eb475bb31da65b68ffbcfdad5
+vtable 0xfffffff006def260 .. 0xfffffff006defcf0  slots=338  size=0x1660  meta_class=0xfffffff007a40540  pure=9
+
+  0 0xfffffff005c0dc34 own    
+  1 0xfffffff005c0dc48 own    
+  2 0xfffffff0076e6454 kernel __ZNK8OSObject7releaseEi
+  3 0xfffffff0076e6468 kernel __ZNK8OSObject14getRetainCountEv
+  4 0xfffffff0076e6470 kernel __ZNK8OSObject6retainEv
+  5 0xfffffff0076e6480 kernel __ZNK8OSObject7releaseEv
+  6 0xfffffff0076e6490 kernel __ZNK8OSObject9serializeEP11OSSerialize
+  7 0xfffffff005c0dc54 own    IOMobileFramebufferLegacy | "missed notification" @%s:%d | IOMobileFramebufferLegacy.cpp
+  8 0xfffffff0076e3d6c kernel __ZNK15OSMetaClassBase9isEqualToEPKS_
+  9 0xfffffff0076e65bc kernel __ZNK8OSObject12taggedRetainEPKv
+ 10 0xfffffff0076e6634 kernel __ZNK8OSObject13taggedReleaseEPKv
+ 11 0xfffffff0076e6644 kernel __ZNK8OSObject13taggedReleaseEPKvi
+ 12 0xfffffff00772a4d8 kernel __ZN9IOService8DispatchE5IORPC
+ 13 0xfffffff0076e66f4 kernel __ZN8OSObject4initEv
+ 14 0xfffffff005c0e614 own    
+ 15 0xfffffff00773ffe4 kernel __ZNK15IORegistryEntry12copyPropertyEPKcPK15IORegistryPlanej
+ 16 0xfffffff007740108 kernel __ZNK15IORegistryEntry12copyPropertyEPK8OSStringPK15IORegistryPlanej
+ 17 0xfffffff00774022c kernel __ZNK15IORegistryEntry12copyPropertyEPK8OSSymbolPK15IORegistryPlanej
+ 18 0xfffffff007740350 kernel __ZNK15IORegistryEntry15copyParentEntryEPK15IORegistryPlane
+ 19 0xfffffff0077403d0 kernel __ZNK15IORegistryEntry14copyChildEntryEPK15IORegistryPlane
+ 20 0xfffffff007740450 kernel __ZN15IORegistryEntry17runPropertyActionEPFiP8OSObjectPvS2_S2_S2_ES1_S2_S2_S2_S2_
+ 21 0xfffffff005c0e404 own    init
+ 22 0xfffffff007740790 kernel __ZN15IORegistryEntry16setPropertyTableEP12OSDictionary
+ 23 0xfffffff007740890 kernel __ZN15IORegistryEntry11setPropertyEPK8OSSymbolP8OSObject
+ 24 0xfffffff007740a5c kernel __ZN15IORegistryEntry11setPropertyEPK8OSStringP8OSObject
+ 25 0xfffffff007740ac0 kernel __ZN15IORegistryEntry11setPropertyEPKcP8OSObject
+ 26 0xfffffff007740b24 kernel __ZN15IORegistryEntry11setPropertyEPKcS1_
+ 27 0xfffffff007740ba8 kernel __ZN15IORegistryEntry11setPropertyEPKcb
+ 28 0xfffffff007740c34 kernel __ZN15IORegistryEntry11setPropertyEPKcyj
+ 29 0xfffffff007740d04 kernel __ZN15IORegistryEntry11setPropertyEPKcPvj
+ 30 0xfffffff007740dd4 kernel __ZN15IORegistryEntry14removePropertyEPK8OSSymbol
+ 31 0xfffffff007740eb4 kernel __ZN15IORegistryEntry14removePropertyEPK8OSString
+ 32 0xfffffff007740efc kernel __ZN15IORegistryEntry14removePropertyEPKc
+ 33 0xfffffff007740f44 kernel __ZNK15IORegistryEntry11getPropertyEPK8OSSymbol
+ 34 0xfffffff007741024 kernel __ZNK15IORegistryEntry11getPropertyEPK8OSString
+ 35 0xfffffff007741078 kernel __ZNK15IORegistryEntry11getPropertyEPKc
+ 36 0xfffffff0077410cc kernel __ZNK15IORegistryEntry11getPropertyEPK8OSSymbolPK15IORegistryPlanej
+ 37 0xfffffff0077411f0 kernel __ZNK15IORegistryEntry11getPropertyEPK8OSStringPK15IORegistryPlanej
+ 38 0xfffffff007741314 kernel __ZNK15IORegistryEntry11getPropertyEPKcPK15IORegistryPlanej
+ 39 0xfffffff007741438 kernel __ZNK15IORegistryEntry12copyPropertyEPK8OSSymbol
+ 40 0xfffffff00774152c kernel __ZNK15IORegistryEntry12copyPropertyEPK8OSString
+ 41 0xfffffff007741620 kernel __ZNK15IORegistryEntry12copyPropertyEPKc
+ 42 0xfffffff007741714 kernel __ZNK15IORegistryEntry24dictionaryWithPropertiesEv
+ 43 0xfffffff0077471d8 kernel __ZNK9IOService19serializePropertiesEP11OSSerialize
+ 44 0xfffffff005c19abc own    setProperties
+ 45 0xfffffff007741964 kernel __ZNK15IORegistryEntry17getParentIteratorEPK15IORegistryPlane
+ 46 0xfffffff007741ac0 kernel __ZNK15IORegistryEntry14applyToParentsEPFvPS_PvES1_PK15IORegistryPlane
+ 47 0xfffffff007741bdc kernel __ZNK15IORegistryEntry14getParentEntryEPK15IORegistryPlane
+ 48 0xfffffff007741c1c kernel __ZNK15IORegistryEntry16getChildIteratorEPK15IORegistryPlane
+ 49 0xfffffff007741d78 kernel __ZNK15IORegistryEntry15applyToChildrenEPFvPS_PvES1_PK15IORegistryPlane
+ 50 0xfffffff007741e94 kernel __ZNK15IORegistryEntry13getChildEntryEPK15IORegistryPlane
+ 51 0xfffffff007741ed4 kernel __ZNK15IORegistryEntry7isChildEPS_PK15IORegistryPlaneb
+ 52 0xfffffff007742014 kernel __ZNK15IORegistryEntry8isParentEPS_PK15IORegistryPlaneb
+ 53 0xfffffff007742154 kernel __ZNK15IORegistryEntry7inPlaneEPK15IORegistryPlane
+ 54 0xfffffff0077422ac kernel __ZNK15IORegistryEntry8getDepthEPK15IORegistryPlane
+ 55 0xfffffff0077423d0 kernel __ZN15IORegistryEntry14attachToParentEPS_PK15IORegistryPlane
+ 56 0xfffffff0077426ec kernel __ZN15IORegistryEntry16detachFromParentEPS_PK15IORegistryPlane
+ 57 0xfffffff00774294c kernel __ZN15IORegistryEntry13attachToChildEPS_PK15IORegistryPlane
+ 58 0xfffffff007742a74 kernel __ZN15IORegistryEntry15detachFromChildEPS_PK15IORegistryPlane
+ 59 0xfffffff007742cd4 kernel __ZN15IORegistryEntry11detachAboveEPK15IORegistryPlane
+ 60 0xfffffff007742d74 kernel __ZN15IORegistryEntry9detachAllEPK15IORegistryPlane
+ 61 0xfffffff007742efc kernel __ZNK15IORegistryEntry7getNameEPK15IORegistryPlane
+ 62 0xfffffff007742fb8 kernel __ZNK15IORegistryEntry8copyNameEPK15IORegistryPlane
+ 63 0xfffffff007743080 kernel __ZNK15IORegistryEntry12compareNamesEP8OSObjectPP8OSString
+ 64 0xfffffff0077431d8 kernel __ZNK15IORegistryEntry11compareNameEP8OSStringPS1_
+ 65 0xfffffff007743264 kernel __ZN15IORegistryEntry7setNameEPK8OSSymbolPK15IORegistryPlane
+ 66 0xfffffff007743334 kernel __ZN15IORegistryEntry7setNameEPKcPK15IORegistryPlane
+ 67 0xfffffff0077433a0 kernel __ZNK15IORegistryEntry11getLocationEPK15IORegistryPlane
+ 68 0xfffffff0077433f0 kernel __ZNK15IORegistryEntry12copyLocationEPK15IORegistryPlane
+ 69 0xfffffff00774347c kernel __ZN15IORegistryEntry11setLocationEPK8OSSymbolPK15IORegistryPlane
+ 70 0xfffffff007743500 kernel __ZN15IORegistryEntry11setLocationEPKcPK15IORegistryPlane
+ 71 0xfffffff00774356c kernel __ZNK15IORegistryEntry7getPathEPcPiPK15IORegistryPlane
+ 72 0xfffffff007743ab4 kernel __ZNK15IORegistryEntry16getPathComponentEPcPiPK15IORegistryPlane
+ 73 0xfffffff007743bb4 kernel __ZN15IORegistryEntry13childFromPathEPKcPK15IORegistryPlanePcPi
+ 74 0xfffffff0077471dc kernel __ZN9IOService4initEP15IORegistryEntryPK15IORegistryPlane
+ 75 0xfffffff00774727c kernel __ZN9IOService16requestTerminateEPS_j
+ 76 0xfffffff0077472e4 kernel __ZN9IOService13willTerminateEPS_j
+ 77 0xfffffff007747308 kernel __ZN9IOService12didTerminateEPS_jPb
+ 78 0xfffffff00776f350 kernel __ZN9IOService15nextIdleTimeoutEyyj
+ 79 0xfffffff005c128a8 own    
+ 80 0xfffffff0077473e0 kernel __ZN9IOService22copyClientWithCategoryEPK8OSSymbol
+ 81 0xfffffff0077474e4 kernel __ZN9IOService15configureReportEP19IOReportChannelListjPvS2_
+ 82 0xfffffff007747784 kernel __ZN9IOService12updateReportEP19IOReportChannelListjPvS2_
+ 83 0xfffffff007747a28 kernel __ZNK9IOService8getStateEv
+ 84 0xfffffff007747a30 kernel __ZN9IOService15registerServiceEj
+ 85 0xfffffff005c0e644 own    IOMobileFramebufferLegacy.cpp | "DISPLAY DRIVER FAILED TO LOAD" @%s:%d
+ 86 0xfffffff005c0e8cc own    start
+ 87 0xfffffff005c0fff4 own    stop
+ 88 0xfffffff007747c88 kernel __ZN9IOService4openEPS_jPv
+ 89 0xfffffff007747db4 kernel __ZN9IOService5closeEPS_j
+ 90 0xfffffff007747edc kernel __ZNK9IOService6isOpenEPKS_
+ 91 0xfffffff007747f38 kernel __ZN9IOService10handleOpenEPS_jPv
+ 92 0xfffffff007747fa4 kernel __ZN9IOService11handleCloseEPS_j
+ 93 0xfffffff007747fbc kernel __ZNK9IOService12handleIsOpenEPKS_
+ 94 0xfffffff007747fdc kernel __ZN9IOService9terminateEj
+ 95 0xfffffff007747fe4 kernel __ZN9IOService8finalizeEj
+ 96 0xfffffff0077481c8 kernel __ZN9IOService18lockForArbitrationEb
+ 97 0xfffffff00774855c kernel __ZN9IOService20unlockForArbitrationEv
+ 98 0xfffffff0077486c4 kernel __ZN9IOService15terminateClientEPS_j
+ 99 0xfffffff007748728 kernel __ZN9IOService12getBusyStateEv
+100 0xfffffff007748734 kernel __ZN9IOService10adjustBusyEi
+101 0xfffffff00774877c kernel __ZN9IOService18matchPropertyTableEP12OSDictionaryPi
+102 0xfffffff007748788 kernel __ZN9IOService18matchPropertyTableEP12OSDictionary
+103 0xfffffff007748790 kernel __ZN9IOService13matchLocationEPS_
+104 0xfffffff0077487d4 kernel __ZN9IOService17addNeededResourceEPKc
+105 0xfffffff007748974 kernel __ZN9IOService15comparePropertyEP12OSDictionaryPKc
+106 0xfffffff007748a08 kernel __ZN9IOService15comparePropertyEP12OSDictionaryPK8OSString
+107 0xfffffff007748a9c kernel __ZN9IOService17comparePropertiesEP12OSDictionaryP12OSCollection
+108 0xfffffff007748bb0 kernel __ZN9IOService6attachEPS_
+109 0xfffffff007748e28 kernel __ZN9IOService6detachEPS_
+110 0xfffffff0077491a4 kernel __ZNK9IOService11getProviderEv
+111 0xfffffff005c142bc own    
+112 0xfffffff007749240 kernel __ZNK9IOService19getProviderIteratorEv
+113 0xfffffff007749254 kernel __ZNK9IOService23getOpenProviderIteratorEv
+114 0xfffffff007749318 kernel __ZNK9IOService9getClientEv
+115 0xfffffff00774932c kernel __ZNK9IOService17getClientIteratorEv
+116 0xfffffff007749340 kernel __ZNK9IOService21getOpenClientIteratorEv
+117 0xfffffff007749404 kernel __ZN9IOService20callPlatformFunctionEPK8OSSymbolbPvS3_S3_S3_
+118 0xfffffff007749754 kernel __ZN9IOService20callPlatformFunctionEPKcbPvS2_S2_S2_
+119 0xfffffff0077497f8 kernel __ZN9IOService12getResourcesEv
+120 0xfffffff007749800 kernel __ZN9IOService20getDeviceMemoryCountEv
+121 0xfffffff007749874 kernel __ZN9IOService24getDeviceMemoryWithIndexEj
+122 0xfffffff0077498f0 kernel __ZN9IOService24mapDeviceMemoryWithIndexEjj
+123 0xfffffff007749934 kernel __ZN9IOService15getDeviceMemoryEv
+124 0xfffffff007749998 kernel __ZN9IOService15setDeviceMemoryEP7OSArray
+125 0xfffffff0077499b0 kernel __ZN9IOService17registerInterruptEiP8OSObjectPFvS1_PvPS_iES2_
+126 0xfffffff007749a7c kernel __ZN9IOService19unregisterInterruptEi
+127 0xfffffff007749b24 kernel __ZN9IOService16getInterruptTypeEiPi
+128 0xfffffff007749bd4 kernel __ZN9IOService15enableInterruptEi
+129 0xfffffff007749c58 kernel __ZN9IOService16disableInterruptEi
+130 0xfffffff007749cdc kernel __ZN9IOService14causeInterruptEi
+131 0xfffffff007749d60 kernel __ZN9IOService12requestProbeEj
+132 0xfffffff007749d6c kernel __ZN9IOService7messageEjPS_Pv
+133 0xfffffff007749d78 kernel __ZN9IOService13messageClientEjP8OSObjectPvm
+134 0xfffffff00774a074 kernel __ZN9IOService14messageClientsEjPvm
+135 0xfffffff00774a0c4 kernel __ZN9IOService16registerInterestEPK8OSSymbolPFiPvS3_jPS_S3_mES3_S3_
+136 0xfffffff00774a190 kernel __ZN9IOService16applyToProvidersEPFvPS_PvES1_
+137 0xfffffff00774a1a4 kernel __ZN9IOService14applyToClientsEPFvPS_PvES1_
+138 0xfffffff00774a1b8 kernel __ZN9IOService17applyToInterestedEPK8OSSymbolPFvP8OSObjectPvES5_
+139 0xfffffff00774a220 kernel __ZN9IOService23acknowledgeNotificationEPvj
+140 0xfffffff00774a22c kernel __ZN9IOService13newUserClientEP4taskPvjP12OSDictionaryPP12IOUserClient
+141 0xfffffff005c10840 own    newUserClient
+142 0xfffffff00774a4b8 kernel __ZN9IOService16stringFromReturnEi
+143 0xfffffff00774a530 kernel __ZN9IOService15errnoFromReturnEi
+144 0xfffffff00775fd68 kernel __ZN9IOService6PMinitEv
+145 0xfffffff00776d13c kernel __ZN9IOService6PMstopEv
+146 0xfffffff00776d120 kernel __ZN9IOService10joinPMtreeEPS_
+147 0xfffffff00776dbc4 kernel __ZN9IOService19registerPowerDriverEPS_P14IOPMPowerStatem
+148 0xfffffff00776e558 kernel __ZN9IOService23requestPowerDomainStateEmP17IOPowerConnectionm
+149 0xfffffff00776f140 kernel __ZN9IOService14activityTickleEmm
+150 0xfffffff00776f3b0 kernel __ZN9IOService17setAggressivenessEmm
+151 0xfffffff00776f3b8 kernel __ZN9IOService17getAggressivenessEmPm
+152 0xfffffff00776d3f4 kernel __ZN9IOService13addPowerChildEPS_
+153 0xfffffff00776da0c kernel __ZN9IOService16removePowerChildEP17IOPowerConnection
+154 0xfffffff00776f1ac kernel __ZN9IOService18setIdleTimerPeriodEm
+155 0xfffffff005c1e390 own    
+156 0xfffffff007770470 kernel __ZN9IOService27maxCapabilityForDomainStateEm
+157 0xfffffff0077704b8 kernel __ZN9IOService31initialPowerStateForDomainStateEm
+158 0xfffffff00777050c kernel __ZN9IOService24powerStateForDomainStateEm
+159 0xfffffff007770554 kernel __ZN9IOService22powerStateWillChangeToEmmPS_
+160 0xfffffff00777055c kernel __ZN9IOService21powerStateDidChangeToEmmPS_
+161 0xfffffff00776f4d0 kernel __ZN9IOService13askChangeDownEm
+162 0xfffffff00776f4dc kernel __ZN9IOService14tellChangeDownEm
+163 0xfffffff00776f4e8 kernel __ZN9IOService16tellNoChangeDownEm
+164 0xfffffff00776f99c kernel __ZN9IOService12tellChangeUpEm
+165 0xfffffff00776f9a8 kernel __ZN9IOService16allowPowerChangeEm
+166 0xfffffff00776fa2c kernel __ZN9IOService17cancelPowerChangeEm
+167 0xfffffff007770564 kernel __ZN9IOService15powerChangeDoneEm
+168 0xfffffff005c2666c own    
+169 0xfffffff005c10998 own    
+170 0xfffffff005c140dc own    
+171 0xfffffff005c14244 own    
+172 0xfffffff005c14254 own    
+173 0xfffffff005c142d4 own    
+174 0xfffffff005c1433c own    
+175 0xfffffff005c19e2c own    
+176 0xfffffff005c150d8 own    
+177 0xfffffff005c159d0 own    isLayerValidForSwap,record_swap_info_gated
+178 0xfffffff005c16930 own    swap_submit
+179 0xfffffff005c196b4 own    totalVBLs | totalSwaps
+180 0xfffffff005c1f3a8 own    
+181 0xfffffff005c1f4dc own    
+182 0xfffffff005c26684 own    
+183 0xfffffff005c1e550 own    
+184 0xfffffff005c14264 own    isMainDisplay
+185 0xfffffff005c1e56c own    
+186 0xfffffff005c1f084 own    
+187 0xfffffff005c142f8 own    
+188 0xfffffff005c1f128 own    getDotPitch
+189 0xfffffff005c1f260 own    
+190 0xfffffff005c1e58c own    get_HDCP_downstream_state_gated
+191 0xfffffff005c1e8d4 own    hdcp_send_request_gated
+192 0xfffffff005c1ed98 own    hdcp_get_reply
+193 0xfffffff005c1efb8 own    
+194 0xfffffff005c1e7a4 own    get_protection_options_gated
+195 0xfffffff005c1cd48 own    
+196 0xfffffff005c1cd64 own    
+197 0xfffffff005c1cd80 own    
+198 0xfffffff005c1cf5c own    
+199 0xfffffff005c1cdbc own    
+200 0xfffffff005c1cda0 own    
+201 0xfffffff005c1ce14 own    get_color_remap_mode
+202 0xfffffff005c1cdd8 own    get_color_remap_mode
+203 0xfffffff005c1cdf8 own    get_color_remap_mode
+204 0xfffffff005c1ce6c own    get_color_remap_mode
+205 0xfffffff005c1ceb8 own    get_color_remap_mode
+206 0xfffffff005c1ced4 own    get_color_remap_mode
+207 0xfffffff005c1cf40 own    
+208 0xfffffff005c1cf70 own    
+209 0xfffffff005c1d208 own    IOMobileFramebufferLegacy.cpp | "Bad tailq elm %p prev->next != elm @%u" @%s:%d | "Bad tailq elm %p next->prev != elm @%u" @%s:%d
+210 0xfffffff005c1b2e0 own    
+211 0xfffffff00770e790 pure   <pure_virtual>
+212 0xfffffff00770e790 pure   supportedFrameInfo
+213 0xfffffff005c1dc88 own    crc_notify
+214 0xfffffff005c1de18 own    powerstate_notify
+215 0xfffffff005c1e018 own    label_performance_statistics
+216 0xfffffff005c10b7c own    
+217 0xfffffff005c10ddc own    
+218 0xfffffff005c15524 own    
+219 0xfffffff005c257f4 own    
+220 0xfffffff005c2580c own    
+221 0xfffffff005c25828 own    
+222 0xfffffff005c26698 own    
+223 0xfffffff005c266cc own    
+224 0xfffffff005c26700 own    
+225 0xfffffff005c26734 own    
+226 0xfffffff005c25844 own    
+227 0xfffffff005c259f4 own    
+228 0xfffffff005c1e498 own    
+229 0xfffffff005c21d60 own    
+230 0xfffffff005c2123c own    
+231 0xfffffff005c21274 own    fetchASGCoeffs
+232 0xfffffff005c1ce34 own    get_color_remap_mode
+233 0xfffffff005c1ce50 own    get_color_remap_mode
+234 0xfffffff005c21290 own    fetchASGCoeffs
+235 0xfffffff005c212b0 own    fetchASGCoeffs
+236 0xfffffff005c212cc own    fetchASGCoeffs
+237 0xfffffff005c212e8 own    fetchASGCoeffs
+238 0xfffffff005c21258 own    
+239 0xfffffff005c2675c own    
+240 0xfffffff005c12b90 own    com.apple.private.allow-explicit-graphics-priority
+241 0xfffffff005c12c50 own    disp_has_no_clients_gated,setSystemConsoleMode_gated,swap_wait_gated
+242 0xfffffff00770e790 pure   <pure_virtual>
+243 0xfffffff00770e790 pure   <pure_virtual>
+244 0xfffffff005c2677c own    
+245 0xfffffff005c26794 own    
+246 0xfffffff005c267ac own    getDisplayDimensions
+247 0xfffffff005c2681c own    
+248 0xfffffff005c26830 own    
+249 0xfffffff005c26844 own    
+250 0xfffffff005c26858 own    
+251 0xfffffff005c26874 own    
+252 0xfffffff005c26888 own    
+253 0xfffffff005c1db4c own    
+254 0xfffffff005c1db10 own    hotPlug_notify_gated
+255 0xfffffff005c268a0 own    
+256 0xfffffff005c268b8 own    
+257 0xfffffff005c268d0 own    
+258 0xfffffff005c268e8 own    
+259 0xfffffff005c268f8 own    
+260 0xfffffff005c26914 own    
+261 0xfffffff005c26930 own    
+262 0xfffffff005c2694c own    
+263 0xfffffff005c26968 own    
+264 0xfffffff005c26984 own    
+265 0xfffffff005c269a0 own    
+266 0xfffffff005c269b8 own    
+267 0xfffffff005c269d0 own    
+268 0xfffffff005c269e8 own    
+269 0xfffffff005c26a08 own    
+270 0xfffffff005c26a28 own    
+271 0xfffffff005c26a58 own    get_timing_attributes_gated
+272 0xfffffff005c26a88 own    
+273 0xfffffff005c26594 own    
+274 0xfffffff005c19e44 own    
+275 0xfffffff005c19e5c own    
+276 0xfffffff005c1b2b8 own    
+277 0xfffffff005c19e80 own    
+278 0xfffffff005c19e98 own    readDataInEDT
+279 0xfffffff005c19e6c own    
+280 0xfffffff005c26a9c own    
+281 0xfffffff005c1cce4 own    
+282 0xfffffff005c1cd10 own    
+283 0xfffffff005c1cd2c own    
+284 0xfffffff005c26ac8 own    
+285 0xfffffff005c1aa10 own    create_default_fb_surface
+286 0xfffffff005c14f34 own    
+287 0xfffffff005c254b4 own    setDisplayRefreshProperties
+288 0xfffffff005c26adc own    
+289 0xfffffff005c1f58c own    label_swap_layer_config
+290 0xfffffff005c26af0 own    
+291 0xfffffff005c1b2c8 own    
+292 0xfffffff00770e790 pure   <pure_virtual>
+293 0xfffffff00770e790 pure   <pure_virtual>
+294 0xfffffff005c26b00 own    
+295 0xfffffff005c23074 own    
+296 0xfffffff005c234a0 own    
+297 0xfffffff005c23188 own    
+298 0xfffffff005c23a14 own    IOMobileFramebufferLegacy.cpp | "Bad tailq elm %p prev->next != elm @%u" @%s:%d | "Bad tailq elm %p next->prev != elm @%u" @%s:%d
+299 0xfffffff005c23cd0 own    
+300 0xfffffff005c2403c own    
+301 0xfffffff005c24314 own    reprogramDisplayWithDummySwapAPT_gated
+302 0xfffffff005c2549c own    
+303 0xfffffff005c21e18 own    
+304 0xfffffff005c21e38 own    label_display_settings
+305 0xfffffff005c26b14 own    
+306 0xfffffff005c26b30 own    
+307 0xfffffff005c26b44 own    
+308 0xfffffff005c1fa98 own    label_swap_info_report
+309 0xfffffff005c26b58 own    
+310 0xfffffff005c26b70 own    
+311 0xfffffff005c210d0 own    setActive
+312 0xfffffff005c26b88 own    
+313 0xfffffff005c26b9c own    
+314 0xfffffff005c26bbc own    
+315 0xfffffff005c26bd4 own    
+316 0xfffffff005c26bf0 own    
+317 0xfffffff005c26c10 own    
+318 0xfffffff005c143ec own    
+319 0xfffffff005c12ae8 own    label_canvas_resize
+320 0xfffffff005c14fd4 own    
+321 0xfffffff00770e790 pure   <pure_virtual>
+322 0xfffffff00770e790 pure   <pure_virtual>
+323 0xfffffff005c24bf4 own    isDevice,getCurrentActiveRegions_gated
+324 0xfffffff005c10e58 own    updateBufferMappingCount_gated
+325 0xfffffff005c26c2c own    
+326 0xfffffff005c26c44 own    
+327 0xfffffff005c1d63c own    
+328 0xfffffff005c1e304 own    
+329 0xfffffff00770e790 pure   <pure_virtual>
+330 0xfffffff005c11be8 own    clear_up_swap_queue_gated
+331 0xfffffff005c1b480 own    
+332 0xfffffff005c1b548 own    
+333 0xfffffff005c1b5a0 own    surface_complete,spinner_surface_alloc
+334 0xfffffff005c26c60 own    
+335 0xfffffff005c26c70 own    
+336 0xfffffff005c1e1d8 own    
+337 0xfffffff005c26c80 own    hotPlug_notify

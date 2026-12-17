@@ -1,0 +1,3674 @@
+{
+ "schema": "unixnu.display-abi.20F66.v1",
+ "kernelcache_sha256": "e6fa75598f47b5a9460a60913e2ac8e4cd6cd60eb475bb31da65b68ffbcfdad5",
+ "bundle": "com.apple.iokit.IOMobileGraphicsFamily",
+ "class": "IOMobileFramebufferLegacy",
+ "instance_size": "0x1660",
+ "vtable": "0xfffffff006def260",
+ "vtable_end": "0xfffffff006defcf0",
+ "slots": 338,
+ "base_slots": 168,
+ "meta_class": "0xfffffff007a40540",
+ "meta_class_vtable": "0xfffffff006defd08",
+ "meta_ctor": "0xfffffff005c0dc6c",
+ "alloc": {
+  "slot": 13,
+  "fn": "0xfffffff005c0dcc4",
+  "kind": "abstract"
+ },
+ "pure_virtual": "0xfffffff00770e790",
+ "pure_slots": [
+  211,
+  212,
+  242,
+  243,
+  292,
+  293,
+  321,
+  322,
+  329
+ ],
+ "pure_slots_21H461": [
+  211,
+  213,
+  245,
+  246,
+  306,
+  307,
+  337,
+  338,
+  345
+ ],
+ "pure_slots_24A446": [
+  214,
+  216,
+  257,
+  258,
+  324,
+  325,
+  358,
+  359,
+  366
+ ],
+ "methods": {
+  "init": {
+   "slots": [
+    21
+   ],
+   "fn": [
+    "0xfffffff005c0e404"
+   ],
+   "evidence": "signature",
+   "note": "virtual bool IOMobileFramebufferLegacy::init(OSDictionary *)"
+  },
+  "setProperties": {
+   "slots": [
+    44
+   ],
+   "fn": [
+    "0xfffffff005c19abc"
+   ],
+   "evidence": "signature",
+   "note": "virtual IOReturn IOMobileFramebufferLegacy::setProperties(OSObject *)"
+  },
+  "start": {
+   "slots": [
+    86
+   ],
+   "fn": [
+    "0xfffffff005c0e8cc"
+   ],
+   "evidence": "signature",
+   "note": "virtual bool IOMobileFramebufferLegacy::start(IOService *)"
+  },
+  "stop": {
+   "slots": [
+    87
+   ],
+   "fn": [
+    "0xfffffff005c0fff4"
+   ],
+   "evidence": "signature",
+   "note": "virtual void IOMobileFramebufferLegacy::stop(IOService *)"
+  },
+  "newUserClient": {
+   "slots": [
+    141
+   ],
+   "fn": [
+    "0xfffffff005c10840"
+   ],
+   "evidence": "string",
+   "note": "\"%s: newUserClient(%d)\"; slot 141 in 21H461/24A446"
+  },
+  "isLayerValidForSwap": {
+   "slots": [
+    177
+   ],
+   "fn": [
+    "0xfffffff005c159d0"
+   ],
+   "evidence": "string",
+   "note": "bool IOMobileFramebufferLegacy::isLayerValidForSwap(uint32_t, IOMFBSwapIORequest *)"
+  },
+  "record_swap_info_gated": {
+   "slots": [
+    177
+   ],
+   "fn": [
+    "0xfffffff005c159d0"
+   ],
+   "evidence": "string",
+   "note": "bool IOMobileFramebufferLegacy::isLayerValidForSwap(uint32_t, IOMFBSwapIORequest *)"
+  },
+  "swap_submit": {
+   "slots": [
+    178
+   ],
+   "fn": [
+    "0xfffffff005c16930"
+   ],
+   "evidence": "signature",
+   "note": "virtual IOMFBStatus IOMobileFramebufferLegacy::swap_submit(IOMFBSwap *, IOUserClient *)"
+  },
+  "isMainDisplay": {
+   "slots": [
+    184
+   ],
+   "fn": [
+    "0xfffffff005c14264"
+   ],
+   "evidence": "shape",
+   "note": "reads bytes this+0x1522 / this+0x152b, returns bool; slot 184 in 21H461 too"
+  },
+  "getDotPitch": {
+   "slots": [
+    188
+   ],
+   "fn": [
+    "0xfffffff005c1f128"
+   ],
+   "evidence": "string",
+   "note": "property \"dot-pitch\"; IOReturn (IOMobileFramebufferLegacy::getDotPitch(uint32_t *)) in 21H461 slot 188"
+  },
+  "get_HDCP_downstream_state_gated": {
+   "slots": [
+    190
+   ],
+   "fn": [
+    "0xfffffff005c1e58c"
+   ],
+   "evidence": "signature",
+   "note": "IOReturn ...::get_HDCP_downstream_state_gated(UpstreamHeader *)"
+  },
+  "hdcp_send_request_gated": {
+   "slots": [
+    191
+   ],
+   "fn": [
+    "0xfffffff005c1e8d4"
+   ],
+   "evidence": "signature",
+   "note": "IOReturn ...::hdcp_send_request_gated(const uint8_t *, size_t, IOMFBNotifyRequestArgs *)"
+  },
+  "hdcp_get_reply": {
+   "slots": [
+    192
+   ],
+   "fn": [
+    "0xfffffff005c1ed98"
+   ],
+   "evidence": "signature",
+   "note": "virtual IOMFBStatus ...::hdcp_get_reply(IOMemoryMap *, size_t *)"
+  },
+  "get_protection_options_gated": {
+   "slots": [
+    194
+   ],
+   "fn": [
+    "0xfffffff005c1e7a4"
+   ],
+   "evidence": "signature",
+   "note": "IOReturn ...::get_protection_options_gated(uint64_t *)"
+  },
+  "get_color_remap_mode": {
+   "slots": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    232,
+    233
+   ],
+   "fn": [
+    "0xfffffff005c1ce14",
+    "0xfffffff005c1cdd8",
+    "0xfffffff005c1cdf8",
+    "0xfffffff005c1ce6c",
+    "0xfffffff005c1ceb8",
+    "0xfffffff005c1ced4",
+    "0xfffffff005c1ce34",
+    "0xfffffff005c1ce50"
+   ],
+   "evidence": "signature",
+   "note": "virtual IOMFBStatus ...::get_color_remap_mode(DisplayColorRemapMode *) const"
+  },
+  "supportedFrameInfo": {
+   "slots": [
+    212
+   ],
+   "fn": [
+    "0xfffffff00770e790"
+   ],
+   "evidence": "pure-anchor",
+   "note": "pure slot; 21H461 slot 213 / 24A446 slot 216 are supportedFrameInfo=0"
+  },
+  "crc_notify": {
+   "slots": [
+    213
+   ],
+   "fn": [
+    "0xfffffff005c1dc88"
+   ],
+   "evidence": "string",
+   "note": "%s: crc_notify(%p, %p, %d, %x, %x)"
+  },
+  "powerstate_notify": {
+   "slots": [
+    214
+   ],
+   "fn": [
+    "0xfffffff005c1de18"
+   ],
+   "evidence": "string",
+   "note": "%s: powerstate_notify(%p, %p, %d)"
+  },
+  "label_performance_statistics": {
+   "slots": [
+    215
+   ],
+   "fn": [
+    "0xfffffff005c1e018"
+   ],
+   "evidence": "label",
+   "note": "function references property \"PerformanceStatistics\" (descriptive label)"
+  },
+  "fetchASGCoeffs": {
+   "slots": [
+    231,
+    234,
+    235,
+    236,
+    237
+   ],
+   "fn": [
+    "0xfffffff005c21274",
+    "0xfffffff005c21290",
+    "0xfffffff005c212b0",
+    "0xfffffff005c212cc",
+    "0xfffffff005c212e8"
+   ],
+   "evidence": "signature",
+   "note": "static bool ...::fetchASGCoeffs(RenderingScalerAttributes *, double)"
+  },
+  "disp_has_no_clients_gated": {
+   "slots": [
+    241
+   ],
+   "fn": [
+    "0xfffffff005c12c50"
+   ],
+   "evidence": "signature",
+   "note": "void ...::disp_has_no_clients_gated()"
+  },
+  "setSystemConsoleMode_gated": {
+   "slots": [
+    241
+   ],
+   "fn": [
+    "0xfffffff005c12c50"
+   ],
+   "evidence": "signature",
+   "note": "void ...::disp_has_no_clients_gated()"
+  },
+  "swap_wait_gated": {
+   "slots": [
+    241
+   ],
+   "fn": [
+    "0xfffffff005c12c50"
+   ],
+   "evidence": "signature",
+   "note": "void ...::disp_has_no_clients_gated()"
+  },
+  "getDisplayDimensions": {
+   "slots": [
+    246
+   ],
+   "fn": [
+    "0xfffffff005c267ac"
+   ],
+   "evidence": "shape",
+   "note": "if (x1) *x1 = this+0x1458; if (x2) *x2 = this+0x145c"
+  },
+  "hotPlug_notify_gated": {
+   "slots": [
+    254
+   ],
+   "fn": [
+    "0xfffffff005c1db10"
+   ],
+   "evidence": "signature",
+   "note": "virtual void ...::hotPlug_notify_gated(uint64_t)"
+  },
+  "get_timing_attributes_gated": {
+   "slots": [
+    271
+   ],
+   "fn": [
+    "0xfffffff005c26a58"
+   ],
+   "evidence": "call-graph",
+   "note": "called by setDisplayRefreshProperties (slot 287); \"%s: get_timing_attributes_gated failed\""
+  },
+  "readDataInEDT": {
+   "slots": [
+    278
+   ],
+   "fn": [
+    "0xfffffff005c19e98"
+   ],
+   "evidence": "signature",
+   "note": "static bool ...::readDataInEDT(IOService *, bool, const char *, const ...)"
+  },
+  "create_default_fb_surface": {
+   "slots": [
+    285
+   ],
+   "fn": [
+    "0xfffffff005c1aa10"
+   ],
+   "evidence": "string",
+   "note": "\"create_default_fb_surface\" / \"PurpleGfxMem\" / getMemoryRegion / layout_buffers"
+  },
+  "setDisplayRefreshProperties": {
+   "slots": [
+    287
+   ],
+   "fn": [
+    "0xfffffff005c254b4"
+   ],
+   "evidence": "signature",
+   "note": "bool ...::setDisplayRefreshProperties()"
+  },
+  "label_swap_layer_config": {
+   "slots": [
+    289
+   ],
+   "fn": [
+    "0xfffffff005c1f58c"
+   ],
+   "evidence": "label",
+   "note": "layer fields src_buffer_Id/src_stride/src_*/dst_*/format/rotation/layer0 (descriptive label)"
+  },
+  "reprogramDisplayWithDummySwapAPT_gated": {
+   "slots": [
+    301
+   ],
+   "fn": [
+    "0xfffffff005c24314"
+   ],
+   "evidence": "signature",
+   "note": "IOReturn ...::reprogramDisplayWithDummySwapAPT_gated(...)"
+  },
+  "label_display_settings": {
+   "slots": [
+    304
+   ],
+   "fn": [
+    "0xfffffff005c21e38"
+   ],
+   "evidence": "label",
+   "note": "panel settings keys ModeBlm/SWSTemp/darkBoot/... (descriptive label)"
+  },
+  "label_swap_info_report": {
+   "slots": [
+    308
+   ],
+   "fn": [
+    "0xfffffff005c1fa98"
+   ],
+   "evidence": "label",
+   "note": "IOReport-style swap state keys (Current Display/Pending Swap/Swap Queue/Last Swaps Array) (descriptive label)"
+  },
+  "setActive": {
+   "slots": [
+    311
+   ],
+   "fn": [
+    "0xfffffff005c210d0"
+   ],
+   "evidence": "string",
+   "note": "property \"setActive\""
+  },
+  "label_canvas_resize": {
+   "slots": [
+    319
+   ],
+   "fn": [
+    "0xfffffff005c12ae8"
+   ],
+   "evidence": "label",
+   "note": "\"IOMFB: resizing canvas: %d %d\" (descriptive label)"
+  },
+  "isDevice": {
+   "slots": [
+    323
+   ],
+   "fn": [
+    "0xfffffff005c24bf4"
+   ],
+   "evidence": "signature",
+   "note": "bool ...::isDevice(char *)"
+  },
+  "getCurrentActiveRegions_gated": {
+   "slots": [
+    323
+   ],
+   "fn": [
+    "0xfffffff005c24bf4"
+   ],
+   "evidence": "signature",
+   "note": "bool ...::isDevice(char *)"
+  },
+  "updateBufferMappingCount_gated": {
+   "slots": [
+    324
+   ],
+   "fn": [
+    "0xfffffff005c10e58"
+   ],
+   "evidence": "signature",
+   "note": "IOReturn ...::updateBufferMappingCount_gated(bool)"
+  },
+  "clear_up_swap_queue_gated": {
+   "slots": [
+    330
+   ],
+   "fn": [
+    "0xfffffff005c11be8"
+   ],
+   "evidence": "signature",
+   "note": "virtual void ...::clear_up_swap_queue_gated()"
+  },
+  "surface_complete": {
+   "slots": [
+    333
+   ],
+   "fn": [
+    "0xfffffff005c1b5a0"
+   ],
+   "evidence": "signature",
+   "note": "void ...::surface_complete(IOMFBDisplayedData *, uint32_t)"
+  },
+  "spinner_surface_alloc": {
+   "slots": [
+    333
+   ],
+   "fn": [
+    "0xfffffff005c1b5a0"
+   ],
+   "evidence": "signature",
+   "note": "void ...::surface_complete(IOMFBDisplayedData *, uint32_t)"
+  },
+  "hotPlug_notify": {
+   "slots": [
+    337
+   ],
+   "fn": [
+    "0xfffffff005c26c80"
+   ],
+   "evidence": "string",
+   "note": "%s: hotPlug_notify(%p, %p, %d)"
+  }
+ },
+ "fields": {
+  "display_width": {
+   "offset": "0x1458",
+   "evidence": "getDisplayDimensions (slot 246) loads w from this+0x1458"
+  },
+  "display_height": {
+   "offset": "0x145c",
+   "evidence": "getDisplayDimensions (slot 246) loads w from this+0x145c"
+  },
+  "main_display_flag_a": {
+   "offset": "0x1522",
+   "evidence": "isMainDisplay (slot 184) reads byte this+0x1522"
+  },
+  "main_display_flag_b": {
+   "offset": "0x152b",
+   "evidence": "isMainDisplay (slot 184) reads byte this+0x152b"
+  }
+ },
+ "fields_probable": {
+  "vsync_clients": {
+   "offset": "0x1320",
+   "evidence": "24A446 relative layout width-0x138; loaded by swap_info_report (308) and clear_up_swap_queue_gated (330)"
+  },
+  "surface_root": {
+   "offset": "0x13a8",
+   "evidence": "24A446 relative layout width-0xb0; loaded by swap_submit (178), create_default_fb_surface (285), surface_complete (333), disp_has_no_clients (241)"
+  },
+  "default_surface": {
+   "offset": "0x13c0",
+   "evidence": "24A446 relative layout width-0x98; loaded/stored by swap_submit (178), create_default_fb_surface (285), surface_complete (333, clears with xzr)"
+  }
+ },
+ "bindings": {
+  "meta_class": "0xfffffff007a40540",
+  "meta_class_vtable": "0xfffffff006defd08",
+  "vtable": "0xfffffff006def260",
+  "ctor_c2": "0xfffffff005c0dbbc",
+  "dtor_d2": "0xfffffff005c0db88",
+  "meta_ctor": "0xfffffff005c0dc6c",
+  "slot0_ctor": "0xfffffff005c0dc34",
+  "slot1_dtor": "0xfffffff005c0dc48",
+  "getMetaClass": "0xfffffff005c0dc54",
+  "alloc": "0xfffffff005c0dcc4"
+ },
+ "checks": [
+  [
+   "0xfffffff006def260",
+   "34dcc005f0ffffff48dcc005f0ffffff"
+  ],
+  [
+   "0xfffffff005c0dc54",
+   "ff4300d1e00700f980f100f000001591"
+  ],
+  [
+   "0xfffffff005c0dcc4",
+   "ff4300d1e00700f9000080d2ff430091"
+  ],
+  [
+   "0xfffffff005c0dbbc",
+   "ffc300d1fd7b02a9fd830091088f00d0"
+  ],
+  [
+   "0xfffffff005c0db88",
+   "ffc300d1fd7b02a9fd830091e00b00f9"
+  ],
+  [
+   "0xfffffff005c0dc6c",
+   "ffc300d1fd7b02a9fd830091088f00d0"
+  ]
+ ],
+ "slot_table": [
+  {
+   "slot": 0,
+   "target": "0xfffffff005c0dc34",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 1,
+   "target": "0xfffffff005c0dc48",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 2,
+   "target": "0xfffffff0076e6454",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject7releaseEi"
+   ]
+  },
+  {
+   "slot": 3,
+   "target": "0xfffffff0076e6468",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject14getRetainCountEv"
+   ]
+  },
+  {
+   "slot": 4,
+   "target": "0xfffffff0076e6470",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject6retainEv"
+   ]
+  },
+  {
+   "slot": 5,
+   "target": "0xfffffff0076e6480",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject7releaseEv"
+   ]
+  },
+  {
+   "slot": 6,
+   "target": "0xfffffff0076e6490",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject9serializeEP11OSSerialize"
+   ]
+  },
+  {
+   "slot": 7,
+   "target": "0xfffffff005c0dc54",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy",
+    "\"missed notification\" @%s:%d",
+    "IOMobileFramebufferLegacy.cpp"
+   ]
+  },
+  {
+   "slot": 8,
+   "target": "0xfffffff0076e3d6c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15OSMetaClassBase9isEqualToEPKS_"
+   ]
+  },
+  {
+   "slot": 9,
+   "target": "0xfffffff0076e65bc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject12taggedRetainEPKv"
+   ]
+  },
+  {
+   "slot": 10,
+   "target": "0xfffffff0076e6634",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject13taggedReleaseEPKv"
+   ]
+  },
+  {
+   "slot": 11,
+   "target": "0xfffffff0076e6644",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK8OSObject13taggedReleaseEPKvi"
+   ]
+  },
+  {
+   "slot": 12,
+   "target": "0xfffffff00772a4d8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService8DispatchE5IORPC"
+   ]
+  },
+  {
+   "slot": 13,
+   "target": "0xfffffff0076e66f4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN8OSObject4initEv"
+   ]
+  },
+  {
+   "slot": 14,
+   "target": "0xfffffff005c0e614",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 15,
+   "target": "0xfffffff00773ffe4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPKcPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 16,
+   "target": "0xfffffff007740108",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPK8OSStringPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 17,
+   "target": "0xfffffff00774022c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPK8OSSymbolPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 18,
+   "target": "0xfffffff007740350",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry15copyParentEntryEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 19,
+   "target": "0xfffffff0077403d0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry14copyChildEntryEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 20,
+   "target": "0xfffffff007740450",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry17runPropertyActionEPFiP8OSObjectPvS2_S2_S2_ES1_S2_S2_S2_S2_"
+   ]
+  },
+  {
+   "slot": 21,
+   "target": "0xfffffff005c0e404",
+   "kind": "own",
+   "strings": [
+    "iomfb_enable_edr_scaling",
+    "virtual bool IOMobileFramebufferLegacy::init(OSDictionary *)"
+   ],
+   "methods": [
+    {
+     "name": "init",
+     "evidence": "signature",
+     "note": "virtual bool IOMobileFramebufferLegacy::init(OSDictionary *)"
+    }
+   ]
+  },
+  {
+   "slot": 22,
+   "target": "0xfffffff007740790",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry16setPropertyTableEP12OSDictionary"
+   ]
+  },
+  {
+   "slot": 23,
+   "target": "0xfffffff007740890",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPK8OSSymbolP8OSObject"
+   ]
+  },
+  {
+   "slot": 24,
+   "target": "0xfffffff007740a5c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPK8OSStringP8OSObject"
+   ]
+  },
+  {
+   "slot": 25,
+   "target": "0xfffffff007740ac0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPKcP8OSObject"
+   ]
+  },
+  {
+   "slot": 26,
+   "target": "0xfffffff007740b24",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPKcS1_"
+   ]
+  },
+  {
+   "slot": 27,
+   "target": "0xfffffff007740ba8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPKcb"
+   ]
+  },
+  {
+   "slot": 28,
+   "target": "0xfffffff007740c34",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPKcyj"
+   ]
+  },
+  {
+   "slot": 29,
+   "target": "0xfffffff007740d04",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setPropertyEPKcPvj"
+   ]
+  },
+  {
+   "slot": 30,
+   "target": "0xfffffff007740dd4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry14removePropertyEPK8OSSymbol"
+   ]
+  },
+  {
+   "slot": 31,
+   "target": "0xfffffff007740eb4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry14removePropertyEPK8OSString"
+   ]
+  },
+  {
+   "slot": 32,
+   "target": "0xfffffff007740efc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry14removePropertyEPKc"
+   ]
+  },
+  {
+   "slot": 33,
+   "target": "0xfffffff007740f44",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPK8OSSymbol"
+   ]
+  },
+  {
+   "slot": 34,
+   "target": "0xfffffff007741024",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPK8OSString"
+   ]
+  },
+  {
+   "slot": 35,
+   "target": "0xfffffff007741078",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPKc"
+   ]
+  },
+  {
+   "slot": 36,
+   "target": "0xfffffff0077410cc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPK8OSSymbolPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 37,
+   "target": "0xfffffff0077411f0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPK8OSStringPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 38,
+   "target": "0xfffffff007741314",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getPropertyEPKcPK15IORegistryPlanej"
+   ]
+  },
+  {
+   "slot": 39,
+   "target": "0xfffffff007741438",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPK8OSSymbol"
+   ]
+  },
+  {
+   "slot": 40,
+   "target": "0xfffffff00774152c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPK8OSString"
+   ]
+  },
+  {
+   "slot": 41,
+   "target": "0xfffffff007741620",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyPropertyEPKc"
+   ]
+  },
+  {
+   "slot": 42,
+   "target": "0xfffffff007741714",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry24dictionaryWithPropertiesEv"
+   ]
+  },
+  {
+   "slot": 43,
+   "target": "0xfffffff0077471d8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService19serializePropertiesEP11OSSerialize"
+   ]
+  },
+  {
+   "slot": 44,
+   "target": "0xfffffff005c19abc",
+   "kind": "own",
+   "strings": [
+    "IOMFBSkipSpinner",
+    "CollectStatistics",
+    "IOMFBSetConsoleMode",
+    "IOMFBPreserveContents",
+    "virtual IOReturn IOMobileFramebufferLegacy::setProperties(OSObject *)"
+   ],
+   "methods": [
+    {
+     "name": "setProperties",
+     "evidence": "signature",
+     "note": "virtual IOReturn IOMobileFramebufferLegacy::setProperties(OSObject *)"
+    }
+   ]
+  },
+  {
+   "slot": 45,
+   "target": "0xfffffff007741964",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry17getParentIteratorEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 46,
+   "target": "0xfffffff007741ac0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry14applyToParentsEPFvPS_PvES1_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 47,
+   "target": "0xfffffff007741bdc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry14getParentEntryEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 48,
+   "target": "0xfffffff007741c1c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry16getChildIteratorEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 49,
+   "target": "0xfffffff007741d78",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry15applyToChildrenEPFvPS_PvES1_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 50,
+   "target": "0xfffffff007741e94",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry13getChildEntryEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 51,
+   "target": "0xfffffff007741ed4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry7isChildEPS_PK15IORegistryPlaneb"
+   ]
+  },
+  {
+   "slot": 52,
+   "target": "0xfffffff007742014",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry8isParentEPS_PK15IORegistryPlaneb"
+   ]
+  },
+  {
+   "slot": 53,
+   "target": "0xfffffff007742154",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry7inPlaneEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 54,
+   "target": "0xfffffff0077422ac",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry8getDepthEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 55,
+   "target": "0xfffffff0077423d0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry14attachToParentEPS_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 56,
+   "target": "0xfffffff0077426ec",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry16detachFromParentEPS_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 57,
+   "target": "0xfffffff00774294c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry13attachToChildEPS_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 58,
+   "target": "0xfffffff007742a74",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry15detachFromChildEPS_PK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 59,
+   "target": "0xfffffff007742cd4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11detachAboveEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 60,
+   "target": "0xfffffff007742d74",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry9detachAllEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 61,
+   "target": "0xfffffff007742efc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry7getNameEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 62,
+   "target": "0xfffffff007742fb8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry8copyNameEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 63,
+   "target": "0xfffffff007743080",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12compareNamesEP8OSObjectPP8OSString"
+   ]
+  },
+  {
+   "slot": 64,
+   "target": "0xfffffff0077431d8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11compareNameEP8OSStringPS1_"
+   ]
+  },
+  {
+   "slot": 65,
+   "target": "0xfffffff007743264",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry7setNameEPK8OSSymbolPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 66,
+   "target": "0xfffffff007743334",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry7setNameEPKcPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 67,
+   "target": "0xfffffff0077433a0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry11getLocationEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 68,
+   "target": "0xfffffff0077433f0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry12copyLocationEPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 69,
+   "target": "0xfffffff00774347c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setLocationEPK8OSSymbolPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 70,
+   "target": "0xfffffff007743500",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry11setLocationEPKcPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 71,
+   "target": "0xfffffff00774356c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry7getPathEPcPiPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 72,
+   "target": "0xfffffff007743ab4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK15IORegistryEntry16getPathComponentEPcPiPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 73,
+   "target": "0xfffffff007743bb4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN15IORegistryEntry13childFromPathEPKcPK15IORegistryPlanePcPi"
+   ]
+  },
+  {
+   "slot": 74,
+   "target": "0xfffffff0077471dc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService4initEP15IORegistryEntryPK15IORegistryPlane"
+   ]
+  },
+  {
+   "slot": 75,
+   "target": "0xfffffff00774727c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16requestTerminateEPS_j"
+   ]
+  },
+  {
+   "slot": 76,
+   "target": "0xfffffff0077472e4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13willTerminateEPS_j"
+   ]
+  },
+  {
+   "slot": 77,
+   "target": "0xfffffff007747308",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12didTerminateEPS_jPb"
+   ]
+  },
+  {
+   "slot": 78,
+   "target": "0xfffffff00776f350",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15nextIdleTimeoutEyyj"
+   ]
+  },
+  {
+   "slot": 79,
+   "target": "0xfffffff005c128a8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 80,
+   "target": "0xfffffff0077473e0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService22copyClientWithCategoryEPK8OSSymbol"
+   ]
+  },
+  {
+   "slot": 81,
+   "target": "0xfffffff0077474e4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15configureReportEP19IOReportChannelListjPvS2_"
+   ]
+  },
+  {
+   "slot": 82,
+   "target": "0xfffffff007747784",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12updateReportEP19IOReportChannelListjPvS2_"
+   ]
+  },
+  {
+   "slot": 83,
+   "target": "0xfffffff007747a28",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService8getStateEv"
+   ]
+  },
+  {
+   "slot": 84,
+   "target": "0xfffffff007747a30",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15registerServiceEj"
+   ]
+  },
+  {
+   "slot": 85,
+   "target": "0xfffffff005c0e644",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"DISPLAY DRIVER FAILED TO LOAD\" @%s:%d"
+   ]
+  },
+  {
+   "slot": 86,
+   "target": "0xfffffff005c0e8cc",
+   "kind": "own",
+   "strings": [
+    "light-em-up",
+    "setParameter",
+    "iommu-parent",
+    "iomd-cache-ttl",
+    "use-legacy-DART",
+    "IOMFB Debug Info",
+    "IOCoreSurfaceRoot",
+    "iomd-early-reclaim",
+    "iomfb_benchmark_fps",
+    "iomfb_drop_noop_swap",
+    "iomfb_disable_display",
+    "iomfb_swap_reject_panic",
+    "iomfb_abort_swap_disable",
+    "iomfb_drop_obsolete_swap",
+    "iomfb_panic_on_boot_failure",
+    "IOMobileFramebufferLegacy.cpp",
+    "\"%s: implementation error for %s\" @%s:%d",
+    "\"%s::Exceeded aborted swap limit\" @%s:%d",
+    "void IOMobileFramebufferLegacy::parse_RTP_boot_args()",
+    "virtual bool IOMobileFramebufferLegacy::start(IOService *)"
+   ],
+   "methods": [
+    {
+     "name": "start",
+     "evidence": "signature",
+     "note": "virtual bool IOMobileFramebufferLegacy::start(IOService *)"
+    }
+   ]
+  },
+  {
+   "slot": 87,
+   "target": "0xfffffff005c0fff4",
+   "kind": "own",
+   "strings": [
+    "AppleMobileFileIntegrity",
+    "IOMobileFramebufferLegacy.cpp",
+    "\"IOMFB: AMFI service is null\" @%s:%d",
+    "\"IOMFB: failed to cast AMFI service!\" @%s:%d",
+    "\"IOMFB: failed to look up AMFI service!\" @%s:%d",
+    "\"IOMFB: cannot find AppleMobileFileIntegrity\" @%s:%d",
+    "virtual void IOMobileFramebufferLegacy::stop(IOService *)"
+   ],
+   "methods": [
+    {
+     "name": "stop",
+     "evidence": "signature",
+     "note": "virtual void IOMobileFramebufferLegacy::stop(IOService *)"
+    }
+   ]
+  },
+  {
+   "slot": 88,
+   "target": "0xfffffff007747c88",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService4openEPS_jPv"
+   ]
+  },
+  {
+   "slot": 89,
+   "target": "0xfffffff007747db4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService5closeEPS_j"
+   ]
+  },
+  {
+   "slot": 90,
+   "target": "0xfffffff007747edc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService6isOpenEPKS_"
+   ]
+  },
+  {
+   "slot": 91,
+   "target": "0xfffffff007747f38",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService10handleOpenEPS_jPv"
+   ]
+  },
+  {
+   "slot": 92,
+   "target": "0xfffffff007747fa4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService11handleCloseEPS_j"
+   ]
+  },
+  {
+   "slot": 93,
+   "target": "0xfffffff007747fbc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService12handleIsOpenEPKS_"
+   ]
+  },
+  {
+   "slot": 94,
+   "target": "0xfffffff007747fdc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService9terminateEj"
+   ]
+  },
+  {
+   "slot": 95,
+   "target": "0xfffffff007747fe4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService8finalizeEj"
+   ]
+  },
+  {
+   "slot": 96,
+   "target": "0xfffffff0077481c8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService18lockForArbitrationEb"
+   ]
+  },
+  {
+   "slot": 97,
+   "target": "0xfffffff00774855c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService20unlockForArbitrationEv"
+   ]
+  },
+  {
+   "slot": 98,
+   "target": "0xfffffff0077486c4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15terminateClientEPS_j"
+   ]
+  },
+  {
+   "slot": 99,
+   "target": "0xfffffff007748728",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12getBusyStateEv"
+   ]
+  },
+  {
+   "slot": 100,
+   "target": "0xfffffff007748734",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService10adjustBusyEi"
+   ]
+  },
+  {
+   "slot": 101,
+   "target": "0xfffffff00774877c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService18matchPropertyTableEP12OSDictionaryPi"
+   ]
+  },
+  {
+   "slot": 102,
+   "target": "0xfffffff007748788",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService18matchPropertyTableEP12OSDictionary"
+   ]
+  },
+  {
+   "slot": 103,
+   "target": "0xfffffff007748790",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13matchLocationEPS_"
+   ]
+  },
+  {
+   "slot": 104,
+   "target": "0xfffffff0077487d4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17addNeededResourceEPKc"
+   ]
+  },
+  {
+   "slot": 105,
+   "target": "0xfffffff007748974",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15comparePropertyEP12OSDictionaryPKc"
+   ]
+  },
+  {
+   "slot": 106,
+   "target": "0xfffffff007748a08",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15comparePropertyEP12OSDictionaryPK8OSString"
+   ]
+  },
+  {
+   "slot": 107,
+   "target": "0xfffffff007748a9c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17comparePropertiesEP12OSDictionaryP12OSCollection"
+   ]
+  },
+  {
+   "slot": 108,
+   "target": "0xfffffff007748bb0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService6attachEPS_"
+   ]
+  },
+  {
+   "slot": 109,
+   "target": "0xfffffff007748e28",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService6detachEPS_"
+   ]
+  },
+  {
+   "slot": 110,
+   "target": "0xfffffff0077491a4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService11getProviderEv"
+   ]
+  },
+  {
+   "slot": 111,
+   "target": "0xfffffff005c142bc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 112,
+   "target": "0xfffffff007749240",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService19getProviderIteratorEv"
+   ]
+  },
+  {
+   "slot": 113,
+   "target": "0xfffffff007749254",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService23getOpenProviderIteratorEv"
+   ]
+  },
+  {
+   "slot": 114,
+   "target": "0xfffffff007749318",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService9getClientEv"
+   ]
+  },
+  {
+   "slot": 115,
+   "target": "0xfffffff00774932c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService17getClientIteratorEv"
+   ]
+  },
+  {
+   "slot": 116,
+   "target": "0xfffffff007749340",
+   "kind": "kernel",
+   "symbols": [
+    "__ZNK9IOService21getOpenClientIteratorEv"
+   ]
+  },
+  {
+   "slot": 117,
+   "target": "0xfffffff007749404",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService20callPlatformFunctionEPK8OSSymbolbPvS3_S3_S3_"
+   ]
+  },
+  {
+   "slot": 118,
+   "target": "0xfffffff007749754",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService20callPlatformFunctionEPKcbPvS2_S2_S2_"
+   ]
+  },
+  {
+   "slot": 119,
+   "target": "0xfffffff0077497f8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12getResourcesEv"
+   ]
+  },
+  {
+   "slot": 120,
+   "target": "0xfffffff007749800",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService20getDeviceMemoryCountEv"
+   ]
+  },
+  {
+   "slot": 121,
+   "target": "0xfffffff007749874",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService24getDeviceMemoryWithIndexEj"
+   ]
+  },
+  {
+   "slot": 122,
+   "target": "0xfffffff0077498f0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService24mapDeviceMemoryWithIndexEjj"
+   ]
+  },
+  {
+   "slot": 123,
+   "target": "0xfffffff007749934",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15getDeviceMemoryEv"
+   ]
+  },
+  {
+   "slot": 124,
+   "target": "0xfffffff007749998",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15setDeviceMemoryEP7OSArray"
+   ]
+  },
+  {
+   "slot": 125,
+   "target": "0xfffffff0077499b0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17registerInterruptEiP8OSObjectPFvS1_PvPS_iES2_"
+   ]
+  },
+  {
+   "slot": 126,
+   "target": "0xfffffff007749a7c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService19unregisterInterruptEi"
+   ]
+  },
+  {
+   "slot": 127,
+   "target": "0xfffffff007749b24",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16getInterruptTypeEiPi"
+   ]
+  },
+  {
+   "slot": 128,
+   "target": "0xfffffff007749bd4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15enableInterruptEi"
+   ]
+  },
+  {
+   "slot": 129,
+   "target": "0xfffffff007749c58",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16disableInterruptEi"
+   ]
+  },
+  {
+   "slot": 130,
+   "target": "0xfffffff007749cdc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService14causeInterruptEi"
+   ]
+  },
+  {
+   "slot": 131,
+   "target": "0xfffffff007749d60",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12requestProbeEj"
+   ]
+  },
+  {
+   "slot": 132,
+   "target": "0xfffffff007749d6c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService7messageEjPS_Pv"
+   ]
+  },
+  {
+   "slot": 133,
+   "target": "0xfffffff007749d78",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13messageClientEjP8OSObjectPvm"
+   ]
+  },
+  {
+   "slot": 134,
+   "target": "0xfffffff00774a074",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService14messageClientsEjPvm"
+   ]
+  },
+  {
+   "slot": 135,
+   "target": "0xfffffff00774a0c4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16registerInterestEPK8OSSymbolPFiPvS3_jPS_S3_mES3_S3_"
+   ]
+  },
+  {
+   "slot": 136,
+   "target": "0xfffffff00774a190",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16applyToProvidersEPFvPS_PvES1_"
+   ]
+  },
+  {
+   "slot": 137,
+   "target": "0xfffffff00774a1a4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService14applyToClientsEPFvPS_PvES1_"
+   ]
+  },
+  {
+   "slot": 138,
+   "target": "0xfffffff00774a1b8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17applyToInterestedEPK8OSSymbolPFvP8OSObjectPvES5_"
+   ]
+  },
+  {
+   "slot": 139,
+   "target": "0xfffffff00774a220",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService23acknowledgeNotificationEPvj"
+   ]
+  },
+  {
+   "slot": 140,
+   "target": "0xfffffff00774a22c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13newUserClientEP4taskPvjP12OSDictionaryPP12IOUserClient"
+   ]
+  },
+  {
+   "slot": 141,
+   "target": "0xfffffff005c10840",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "newUserClient",
+     "evidence": "string",
+     "note": "\"%s: newUserClient(%d)\"; slot 141 in 21H461/24A446"
+    }
+   ]
+  },
+  {
+   "slot": 142,
+   "target": "0xfffffff00774a4b8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16stringFromReturnEi"
+   ]
+  },
+  {
+   "slot": 143,
+   "target": "0xfffffff00774a530",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15errnoFromReturnEi"
+   ]
+  },
+  {
+   "slot": 144,
+   "target": "0xfffffff00775fd68",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService6PMinitEv"
+   ]
+  },
+  {
+   "slot": 145,
+   "target": "0xfffffff00776d13c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService6PMstopEv"
+   ]
+  },
+  {
+   "slot": 146,
+   "target": "0xfffffff00776d120",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService10joinPMtreeEPS_"
+   ]
+  },
+  {
+   "slot": 147,
+   "target": "0xfffffff00776dbc4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService19registerPowerDriverEPS_P14IOPMPowerStatem"
+   ]
+  },
+  {
+   "slot": 148,
+   "target": "0xfffffff00776e558",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService23requestPowerDomainStateEmP17IOPowerConnectionm"
+   ]
+  },
+  {
+   "slot": 149,
+   "target": "0xfffffff00776f140",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService14activityTickleEmm"
+   ]
+  },
+  {
+   "slot": 150,
+   "target": "0xfffffff00776f3b0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17setAggressivenessEmm"
+   ]
+  },
+  {
+   "slot": 151,
+   "target": "0xfffffff00776f3b8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17getAggressivenessEmPm"
+   ]
+  },
+  {
+   "slot": 152,
+   "target": "0xfffffff00776d3f4",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13addPowerChildEPS_"
+   ]
+  },
+  {
+   "slot": 153,
+   "target": "0xfffffff00776da0c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16removePowerChildEP17IOPowerConnection"
+   ]
+  },
+  {
+   "slot": 154,
+   "target": "0xfffffff00776f1ac",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService18setIdleTimerPeriodEm"
+   ]
+  },
+  {
+   "slot": 155,
+   "target": "0xfffffff005c1e390",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 156,
+   "target": "0xfffffff007770470",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService27maxCapabilityForDomainStateEm"
+   ]
+  },
+  {
+   "slot": 157,
+   "target": "0xfffffff0077704b8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService31initialPowerStateForDomainStateEm"
+   ]
+  },
+  {
+   "slot": 158,
+   "target": "0xfffffff00777050c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService24powerStateForDomainStateEm"
+   ]
+  },
+  {
+   "slot": 159,
+   "target": "0xfffffff007770554",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService22powerStateWillChangeToEmmPS_"
+   ]
+  },
+  {
+   "slot": 160,
+   "target": "0xfffffff00777055c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService21powerStateDidChangeToEmmPS_"
+   ]
+  },
+  {
+   "slot": 161,
+   "target": "0xfffffff00776f4d0",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService13askChangeDownEm"
+   ]
+  },
+  {
+   "slot": 162,
+   "target": "0xfffffff00776f4dc",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService14tellChangeDownEm"
+   ]
+  },
+  {
+   "slot": 163,
+   "target": "0xfffffff00776f4e8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16tellNoChangeDownEm"
+   ]
+  },
+  {
+   "slot": 164,
+   "target": "0xfffffff00776f99c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService12tellChangeUpEm"
+   ]
+  },
+  {
+   "slot": 165,
+   "target": "0xfffffff00776f9a8",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService16allowPowerChangeEm"
+   ]
+  },
+  {
+   "slot": 166,
+   "target": "0xfffffff00776fa2c",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService17cancelPowerChangeEm"
+   ]
+  },
+  {
+   "slot": 167,
+   "target": "0xfffffff007770564",
+   "kind": "kernel",
+   "symbols": [
+    "__ZN9IOService15powerChangeDoneEm"
+   ]
+  },
+  {
+   "slot": 168,
+   "target": "0xfffffff005c2666c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 169,
+   "target": "0xfffffff005c10998",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 170,
+   "target": "0xfffffff005c140dc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 171,
+   "target": "0xfffffff005c14244",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 172,
+   "target": "0xfffffff005c14254",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 173,
+   "target": "0xfffffff005c142d4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 174,
+   "target": "0xfffffff005c1433c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 175,
+   "target": "0xfffffff005c19e2c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 176,
+   "target": "0xfffffff005c150d8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 177,
+   "target": "0xfffffff005c159d0",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d",
+    "\"Bad tailq head %p first->prev != head @%u\" @%s:%d",
+    "bool IOMobileFramebufferLegacy::isLayerValidForSwap(uint32_t, IOMFBSwapIORequest *)",
+    "void IOMobileFramebufferLegacy::record_swap_info_gated(IOMFBSwapIORequest *, IOMFBSwapCompletionState)"
+   ],
+   "methods": [
+    {
+     "name": "isLayerValidForSwap",
+     "evidence": "string",
+     "note": "bool IOMobileFramebufferLegacy::isLayerValidForSwap(uint32_t, IOMFBSwapIORequest *)"
+    },
+    {
+     "name": "record_swap_info_gated",
+     "evidence": "string",
+     "note": "void ...::record_swap_info_gated(IOMFBSwapIORequest *, IOMFBSwapCompletionState)"
+    }
+   ]
+  },
+  {
+   "slot": 178,
+   "target": "0xfffffff005c16930",
+   "kind": "own",
+   "strings": [
+    "hid-input",
+    "swap_queue",
+    "swap_submit",
+    "display-presentation",
+    "IOSurfaceDisplayTimes",
+    "display-frame-generation",
+    "kIOSurfaceTouchEventTimes",
+    "IOMobileFramebufferLegacy.cpp",
+    "\"bad IOFence callback\" @%s:%d",
+    "\"IOMFB: swap rejected\" @%s:%d",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d",
+    "\"%s System error: Mismatched data size\\n\" @%s:%d",
+    "\"%s System error: Failure to prepare memory descriptor\\n\" @%s:%d",
+    "virtual IOMFBStatus IOMobileFramebufferLegacy::swap_submit(IOMFBSwap *, IOUserClient *)"
+   ],
+   "methods": [
+    {
+     "name": "swap_submit",
+     "evidence": "signature",
+     "note": "virtual IOMFBStatus IOMobileFramebufferLegacy::swap_submit(IOMFBSwap *, IOUserClient *)"
+    }
+   ]
+  },
+  {
+   "slot": 179,
+   "target": "0xfffffff005c196b4",
+   "kind": "own",
+   "strings": [
+    "totalVBLs",
+    "totalSwaps"
+   ]
+  },
+  {
+   "slot": 180,
+   "target": "0xfffffff005c1f3a8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 181,
+   "target": "0xfffffff005c1f4dc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 182,
+   "target": "0xfffffff005c26684",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 183,
+   "target": "0xfffffff005c1e550",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 184,
+   "target": "0xfffffff005c14264",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "isMainDisplay",
+     "evidence": "shape",
+     "note": "reads bytes this+0x1522 / this+0x152b, returns bool; slot 184 in 21H461 too"
+    }
+   ]
+  },
+  {
+   "slot": 185,
+   "target": "0xfffffff005c1e56c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 186,
+   "target": "0xfffffff005c1f084",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 187,
+   "target": "0xfffffff005c142f8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 188,
+   "target": "0xfffffff005c1f128",
+   "kind": "own",
+   "strings": [
+    "dot-pitch"
+   ],
+   "methods": [
+    {
+     "name": "getDotPitch",
+     "evidence": "string",
+     "note": "property \"dot-pitch\"; IOReturn (IOMobileFramebufferLegacy::getDotPitch(uint32_t *)) in 21H461 slot 188"
+    }
+   ]
+  },
+  {
+   "slot": 189,
+   "target": "0xfffffff005c1f260",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 190,
+   "target": "0xfffffff005c1e58c",
+   "kind": "own",
+   "strings": [
+    "IOReturn IOMobileFramebufferLegacy::get_HDCP_downstream_state_gated(UpstreamHeader *)"
+   ],
+   "methods": [
+    {
+     "name": "get_HDCP_downstream_state_gated",
+     "evidence": "signature",
+     "note": "IOReturn ...::get_HDCP_downstream_state_gated(UpstreamHeader *)"
+    }
+   ]
+  },
+  {
+   "slot": 191,
+   "target": "0xfffffff005c1e8d4",
+   "kind": "own",
+   "strings": [
+    "IOReturn iomfb_CreateAUPPacketCallback(OSObject *, OSData *, void *)",
+    "IOReturn IOMobileFramebufferLegacy::hdcp_send_request_gated(const uint8_t *, size_t, IOMFBNotifyRequestArgs *)"
+   ],
+   "methods": [
+    {
+     "name": "hdcp_send_request_gated",
+     "evidence": "signature",
+     "note": "IOReturn ...::hdcp_send_request_gated(const uint8_t *, size_t, IOMFBNotifyRequestArgs *)"
+    }
+   ]
+  },
+  {
+   "slot": 192,
+   "target": "0xfffffff005c1ed98",
+   "kind": "own",
+   "strings": [
+    "virtual IOMFBStatus IOMobileFramebufferLegacy::hdcp_get_reply(IOMemoryMap *, size_t *)"
+   ],
+   "methods": [
+    {
+     "name": "hdcp_get_reply",
+     "evidence": "signature",
+     "note": "virtual IOMFBStatus ...::hdcp_get_reply(IOMemoryMap *, size_t *)"
+    }
+   ]
+  },
+  {
+   "slot": 193,
+   "target": "0xfffffff005c1efb8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 194,
+   "target": "0xfffffff005c1e7a4",
+   "kind": "own",
+   "strings": [
+    "IOReturn IOMobileFramebufferLegacy::get_protection_options_gated(uint64_t *)"
+   ],
+   "methods": [
+    {
+     "name": "get_protection_options_gated",
+     "evidence": "signature",
+     "note": "IOReturn ...::get_protection_options_gated(uint64_t *)"
+    }
+   ]
+  },
+  {
+   "slot": 195,
+   "target": "0xfffffff005c1cd48",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 196,
+   "target": "0xfffffff005c1cd64",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 197,
+   "target": "0xfffffff005c1cd80",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 198,
+   "target": "0xfffffff005c1cf5c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 199,
+   "target": "0xfffffff005c1cdbc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 200,
+   "target": "0xfffffff005c1cda0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 201,
+   "target": "0xfffffff005c1ce14",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "virtual IOMFBStatus ...::get_color_remap_mode(DisplayColorRemapMode *) const"
+    }
+   ]
+  },
+  {
+   "slot": 202,
+   "target": "0xfffffff005c1cdd8",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 203,
+   "target": "0xfffffff005c1cdf8",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 204,
+   "target": "0xfffffff005c1ce6c",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 205,
+   "target": "0xfffffff005c1ceb8",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 206,
+   "target": "0xfffffff005c1ced4",
+   "kind": "own",
+   "strings": [
+    "virtual IOMFBStatus IOMobileFramebufferLegacy::get_color_remap_mode(DisplayColorRemapMode *) const"
+   ],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 207,
+   "target": "0xfffffff005c1cf40",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 208,
+   "target": "0xfffffff005c1cf70",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 209,
+   "target": "0xfffffff005c1d208",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d"
+   ]
+  },
+  {
+   "slot": 210,
+   "target": "0xfffffff005c1b2e0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 211,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 212,
+   "target": "0xfffffff00770e790",
+   "kind": "pure",
+   "methods": [
+    {
+     "name": "supportedFrameInfo",
+     "evidence": "pure-anchor",
+     "note": "pure slot; 21H461 slot 213 / 24A446 slot 216 are supportedFrameInfo=0"
+    }
+   ]
+  },
+  {
+   "slot": 213,
+   "target": "0xfffffff005c1dc88",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "crc_notify",
+     "evidence": "string",
+     "note": "%s: crc_notify(%p, %p, %d, %x, %x)"
+    }
+   ]
+  },
+  {
+   "slot": 214,
+   "target": "0xfffffff005c1de18",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "powerstate_notify",
+     "evidence": "string",
+     "note": "%s: powerstate_notify(%p, %p, %d)"
+    }
+   ]
+  },
+  {
+   "slot": 215,
+   "target": "0xfffffff005c1e018",
+   "kind": "own",
+   "strings": [
+    "PerformanceStatistics"
+   ],
+   "methods": [
+    {
+     "name": "label_performance_statistics",
+     "evidence": "label",
+     "note": "function references property \"PerformanceStatistics\" (descriptive label)"
+    }
+   ]
+  },
+  {
+   "slot": 216,
+   "target": "0xfffffff005c10b7c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 217,
+   "target": "0xfffffff005c10ddc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 218,
+   "target": "0xfffffff005c15524",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 219,
+   "target": "0xfffffff005c257f4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 220,
+   "target": "0xfffffff005c2580c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 221,
+   "target": "0xfffffff005c25828",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 222,
+   "target": "0xfffffff005c26698",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 223,
+   "target": "0xfffffff005c266cc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 224,
+   "target": "0xfffffff005c26700",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 225,
+   "target": "0xfffffff005c26734",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 226,
+   "target": "0xfffffff005c25844",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 227,
+   "target": "0xfffffff005c259f4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 228,
+   "target": "0xfffffff005c1e498",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 229,
+   "target": "0xfffffff005c21d60",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 230,
+   "target": "0xfffffff005c2123c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 231,
+   "target": "0xfffffff005c21274",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "fetchASGCoeffs",
+     "evidence": "signature",
+     "note": "static bool ...::fetchASGCoeffs(RenderingScalerAttributes *, double)"
+    }
+   ]
+  },
+  {
+   "slot": 232,
+   "target": "0xfffffff005c1ce34",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 233,
+   "target": "0xfffffff005c1ce50",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_color_remap_mode",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 234,
+   "target": "0xfffffff005c21290",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "fetchASGCoeffs",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 235,
+   "target": "0xfffffff005c212b0",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "fetchASGCoeffs",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 236,
+   "target": "0xfffffff005c212cc",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "fetchASGCoeffs",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 237,
+   "target": "0xfffffff005c212e8",
+   "kind": "own",
+   "strings": [
+    "static IOService *IOMobileFramebufferLegacy::findAndRetainService(IOService *, const char *)",
+    "static bool IOMobileFramebufferLegacy::fetchASGCoeffs(IOMobileFramebufferLegacy::RenderingScalerAttributes *, double)"
+   ],
+   "methods": [
+    {
+     "name": "fetchASGCoeffs",
+     "evidence": "signature",
+     "note": "same signature"
+    }
+   ]
+  },
+  {
+   "slot": 238,
+   "target": "0xfffffff005c21258",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 239,
+   "target": "0xfffffff005c2675c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 240,
+   "target": "0xfffffff005c12b90",
+   "kind": "own",
+   "strings": [
+    "com.apple.private.allow-explicit-graphics-priority"
+   ]
+  },
+  {
+   "slot": 241,
+   "target": "0xfffffff005c12c50",
+   "kind": "own",
+   "strings": [
+    "swap_wait_gated",
+    "iomfb_rack_debug",
+    "SystemConsoleMode",
+    "IOMobileFramebufferLegacy.cpp",
+    "BBBBBBBBBBGGGGGGGGGGRRRRRRRRRR",
+    "void IOMobileFramebufferLegacy::disp_has_no_clients_gated()",
+    "void IOMobileFramebufferLegacy::setSystemConsoleMode_gated(bool)",
+    "\"IOMFB: swap_wait_gated blocked for more than 5 seconds. Should not happen. Panicking\\n\" @%s:%d"
+   ],
+   "methods": [
+    {
+     "name": "disp_has_no_clients_gated",
+     "evidence": "signature",
+     "note": "void ...::disp_has_no_clients_gated()"
+    },
+    {
+     "name": "setSystemConsoleMode_gated",
+     "evidence": "string",
+     "note": "void ...::setSystemConsoleMode_gated(bool)"
+    },
+    {
+     "name": "swap_wait_gated",
+     "evidence": "string",
+     "note": "\"swap_wait_gated blocked for more than 5 seconds\""
+    }
+   ]
+  },
+  {
+   "slot": 242,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 243,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 244,
+   "target": "0xfffffff005c2677c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 245,
+   "target": "0xfffffff005c26794",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 246,
+   "target": "0xfffffff005c267ac",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "getDisplayDimensions",
+     "evidence": "shape",
+     "note": "if (x1) *x1 = this+0x1458; if (x2) *x2 = this+0x145c"
+    }
+   ]
+  },
+  {
+   "slot": 247,
+   "target": "0xfffffff005c2681c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 248,
+   "target": "0xfffffff005c26830",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 249,
+   "target": "0xfffffff005c26844",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 250,
+   "target": "0xfffffff005c26858",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 251,
+   "target": "0xfffffff005c26874",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 252,
+   "target": "0xfffffff005c26888",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 253,
+   "target": "0xfffffff005c1db4c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 254,
+   "target": "0xfffffff005c1db10",
+   "kind": "own",
+   "strings": [
+    "virtual void IOMobileFramebufferLegacy::hotPlug_notify_gated(uint64_t)"
+   ],
+   "methods": [
+    {
+     "name": "hotPlug_notify_gated",
+     "evidence": "signature",
+     "note": "virtual void ...::hotPlug_notify_gated(uint64_t)"
+    }
+   ]
+  },
+  {
+   "slot": 255,
+   "target": "0xfffffff005c268a0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 256,
+   "target": "0xfffffff005c268b8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 257,
+   "target": "0xfffffff005c268d0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 258,
+   "target": "0xfffffff005c268e8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 259,
+   "target": "0xfffffff005c268f8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 260,
+   "target": "0xfffffff005c26914",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 261,
+   "target": "0xfffffff005c26930",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 262,
+   "target": "0xfffffff005c2694c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 263,
+   "target": "0xfffffff005c26968",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 264,
+   "target": "0xfffffff005c26984",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 265,
+   "target": "0xfffffff005c269a0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 266,
+   "target": "0xfffffff005c269b8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 267,
+   "target": "0xfffffff005c269d0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 268,
+   "target": "0xfffffff005c269e8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 269,
+   "target": "0xfffffff005c26a08",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 270,
+   "target": "0xfffffff005c26a28",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 271,
+   "target": "0xfffffff005c26a58",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "get_timing_attributes_gated",
+     "evidence": "call-graph",
+     "note": "called by setDisplayRefreshProperties (slot 287); \"%s: get_timing_attributes_gated failed\""
+    }
+   ]
+  },
+  {
+   "slot": 272,
+   "target": "0xfffffff005c26a88",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 273,
+   "target": "0xfffffff005c26594",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 274,
+   "target": "0xfffffff005c19e44",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 275,
+   "target": "0xfffffff005c19e5c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 276,
+   "target": "0xfffffff005c1b2b8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 277,
+   "target": "0xfffffff005c19e80",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 278,
+   "target": "0xfffffff005c19e98",
+   "kind": "own",
+   "strings": [
+    "j172",
+    "j171",
+    "n104",
+    "framebuffer-width",
+    "framebuffer-height",
+    "static bool IOMobileFramebufferLegacy::readDataInEDT(IOService *, bool, const char *, const uint32_t, uint32_t *)"
+   ],
+   "methods": [
+    {
+     "name": "readDataInEDT",
+     "evidence": "signature",
+     "note": "static bool ...::readDataInEDT(IOService *, bool, const char *, const ...)"
+    }
+   ]
+  },
+  {
+   "slot": 279,
+   "target": "0xfffffff005c19e6c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 280,
+   "target": "0xfffffff005c26a9c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 281,
+   "target": "0xfffffff005c1cce4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 282,
+   "target": "0xfffffff005c1cd10",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 283,
+   "target": "0xfffffff005c1cd2c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 284,
+   "target": "0xfffffff005c26ac8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 285,
+   "target": "0xfffffff005c1aa10",
+   "kind": "own",
+   "strings": [
+    "PurpleGfxMem",
+    "create_default_fb_surface"
+   ],
+   "methods": [
+    {
+     "name": "create_default_fb_surface",
+     "evidence": "string",
+     "note": "\"create_default_fb_surface\" / \"PurpleGfxMem\" / getMemoryRegion / layout_buffers"
+    }
+   ]
+  },
+  {
+   "slot": 286,
+   "target": "0xfffffff005c14f34",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 287,
+   "target": "0xfffffff005c254b4",
+   "kind": "own",
+   "strings": [
+    "displayRefreshStep",
+    "IOMFBDisplayRefresh",
+    "displayMinRefreshInterval",
+    "displayMaxRefreshInterval",
+    "displayRefreshStepMachTime",
+    "displayMinRefreshIntervalMachTime",
+    "displayMaxRefreshIntervalMachTime",
+    "bool IOMobileFramebufferLegacy::setDisplayRefreshProperties()"
+   ],
+   "methods": [
+    {
+     "name": "setDisplayRefreshProperties",
+     "evidence": "signature",
+     "note": "bool ...::setDisplayRefreshProperties()"
+    }
+   ]
+  },
+  {
+   "slot": 288,
+   "target": "0xfffffff005c26adc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 289,
+   "target": "0xfffffff005c1f58c",
+   "kind": "own",
+   "strings": [
+    "src_x",
+    "dst_y",
+    "src_y",
+    "dst_x",
+    "format",
+    "swapId",
+    "enabled",
+    "rotation",
+    "dst_width",
+    "src_width",
+    "completed",
+    "src_height",
+    "src_stride",
+    "dst_height",
+    "src_buffer_Id"
+   ],
+   "methods": [
+    {
+     "name": "label_swap_layer_config",
+     "evidence": "label",
+     "note": "layer fields src_buffer_Id/src_stride/src_*/dst_*/format/rotation/layer0 (descriptive label)"
+    }
+   ]
+  },
+  {
+   "slot": 290,
+   "target": "0xfffffff005c26af0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 291,
+   "target": "0xfffffff005c1b2c8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 292,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 293,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 294,
+   "target": "0xfffffff005c26b00",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 295,
+   "target": "0xfffffff005c23074",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 296,
+   "target": "0xfffffff005c234a0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 297,
+   "target": "0xfffffff005c23188",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 298,
+   "target": "0xfffffff005c23a14",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d"
+   ]
+  },
+  {
+   "slot": 299,
+   "target": "0xfffffff005c23cd0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 300,
+   "target": "0xfffffff005c2403c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 301,
+   "target": "0xfffffff005c24314",
+   "kind": "own",
+   "strings": [
+    "Location",
+    "IOAVVideoInterface",
+    "IOReturn IOMobileFramebufferLegacy::reprogramDisplayWithDummySwapAPT_gated(IOMFBSwapRequestIntent, IOMFBSwap *, uint64_t)"
+   ],
+   "methods": [
+    {
+     "name": "reprogramDisplayWithDummySwapAPT_gated",
+     "evidence": "signature",
+     "note": "IOReturn ...::reprogramDisplayWithDummySwapAPT_gated(...)"
+    }
+   ]
+  },
+  {
+   "slot": 302,
+   "target": "0xfffffff005c2549c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 303,
+   "target": "0xfffffff005c21e18",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 304,
+   "target": "0xfffffff005c21e38",
+   "kind": "own",
+   "strings": [
+    "ModeBlm",
+    "SWSTemp",
+    "darkBoot",
+    "QoSDebug",
+    "BLMAHMode",
+    "enableLAC",
+    "enableSWS",
+    "AOTEnable",
+    "PCCEnable",
+    "BLNitsCap",
+    "VUCEnable",
+    "VSHHistVal",
+    "SPUCEnable",
+    "APTResetCA",
+    "SkipRegion",
+    "maxPeakBpp",
+    "APTFixedRR",
+    "VRRDivisor",
+    "AODFixedRR",
+    "clockRatio",
+    "VRRVersion",
+    "enableSBIM",
+    "TLStrength",
+    "ADCLLoadAll",
+    "enableStats",
+    "DebugUInt32",
+    "APTEnableCA",
+    "PDCExitTime",
+    "PCC2DEnable",
+    "RTPLCEnable",
+    "ProxScanPlan",
+    "PDCCutoffLux",
+    "APTEnablePRC",
+    "uniformity2D",
+    "BLMAHUPCount",
+    "BLMPLimitCfg",
+    "PDCExitCount",
+    "APTPDCEnable",
+    "PDCEntryTime",
+    "enableDither",
+    "enableABGMode",
+    "RTPLCEnableFD",
+    "enableBICMode",
+    "PDCGlobalTemp",
+    "APTEnableCDFD",
+    "RTPLCEnableRT",
+    "maxAverageBpp",
+    "enablePLCMode",
+    "enableDBMMode",
+    "PCCEnableLogs",
+    "APTEventsMask",
+    "APTEnableLogs",
+    "BLMVLEDManual",
+    "ExportCRCAtVBI",
+    "M3DiagsTimeout",
+    "RTPLCBLNitsCap",
+    "ForceAOTARMode",
+    "backlightValue",
+    "APTPDCEnablePM",
+    "ESDThresholdMS",
+    "PCCCabalEnable",
+    "BypassPCC2DLed",
+    "PDCSettleCount",
+    "DisablePCC2DBrc",
+    "PDCAlwaysOnNits",
+    "DisableTempComp",
+    "CMDegammaMethod",
+    "forceEnableACSS",
+    "enableBLMSloper",
+    "RTPLCNitsThresh",
+    "PanicOnHungSwap",
+    "BLMAHOutputFreq",
+    "LPFControlValue",
+    "APTEnableEvents",
+    "IOMFBSupportsICC",
+    "enableHighGrayOD",
+    "BLMStandbyEnable",
+    "enableBICUpdates",
+    "ProxScanPosition",
+    "NormalModeEnable",
+    "enableGPAlphaDiv",
+    "FakeTconESDEvent",
+    "LPFControl2Value",
+    "TLBrightOverride",
+    "PCC2DLedAccelLog",
+    "PCC2DLedAccelOut",
+    "DPBMaxSlopeValue",
+    "PCCTrinityEnable",
+    "IdleCachingMethod",
+    "enableGamutMapper",
+    "EnableKernelTests",
+    "enableLatLeakComp",
+    "enableGPDeringing",
+    "RTPLCBLNitsScaler",
+    "overrideBacklight",
+    "ChargeValuesReset",
+    "AmbientBrightness",
+    "PDCSaveLongFrames",
+    "enableVideoCaching",
+    "IOMFBStatsTapPoint",
+    "APTPDCEnableRepeat",
+    "RTPLCEnableNitsCap",
+    "enablePixelCapture",
+    "CECorrectionFactor",
+    "enablePowerGateDCS",
+    "AODWaitForWalkdown",
+    "enableDarkEnhancer",
+    "PixelCaptureConfig",
+    "QMSVRREnableConfig",
+    "pccLumaGammaFactor",
+    "APTPanicOnChargeOOB",
+    "APTLimitRefreshRate",
+    "BLMAHStatsLogEnable",
+    "overrideLPFControls",
+    "FrameInfoForRepeats",
+    "DPBLPFMaxSlopeValue",
+    "overdriveCompCutoff",
+    "enableABGDynamicMap",
+    "debugHardPowerEvent",
+    "enablePartialUpdate",
+    "APTDefaultGrayValue",
+    "ChargeValuesPublish",
+    "brightnessCorrection",
+    "IOMFBBrightnessLevel",
+    "APTEnableDefaultGray",
+    "overrideDPBMaxSlopes",
+    "BLMAHOutputLogEnable",
+    "BlendOutputCSCMethod",
+    "PDCContentSwitchCount",
+    "enableMockALSSCapture",
+    "EnableEven60FPSFrames",
+    "enableGammaCorrection",
+    "brightnessCorrectionB",
+    "DisableDisplayOptimize",
+    "IOMFBSupportsHDR10Plus",
+    "enableADBEColorManager",
+    "APTEnableConfigExpired",
+    "APTPanicOnChargeParity",
+    "RuntimeProperty::COUNT",
+    "IOMFBBrightnessLevelMA",
+    "APTPanicOnStuckPolarity",
+    "dummySystemWantsCaching",
+    "IOMFBBrightnessLevelIDAC",
+    "PDCSaveRepeatUnstablePCC",
+    "RuntimeProperty::UNKNOWN",
+    "disableSystemCachingInput",
+    "IOMFBWideGamutPassthrough",
+    "allocateDefaultFramebuffer",
+    "IOMFBTestBacklightDimValue",
+    "RTPLCEnablePredThreshCross",
+    "enableWhitePointCorrection",
+    "enableFiltersNoRewriteMode",
+    "enable2DTemperatureCorrection",
+    "forcePixelBacklightModulation",
+    "limit_max_physical_brightness",
+    "IOMFBContrastEnhancerStrength",
+    "requestPixelBacklightModulation",
+    "enableSubPixelLayoutCompensation",
+    "IOMFBBrightnessCompensationEnable",
+    "enableDefaultTemperatureCorrection",
+    "IOMFBTemperatureCompensationEnable",
+    "enableAmbientLightSensorStatistics",
+    "RuntimeProperty::LAST_IDLE_DETECTOR",
+    "RuntimeProperty::registerTraceEnable",
+    "RuntimeProperty::FIRST_IDLE_DETECTOR",
+    "RuntimeProperty::frameInfoTraceEnable",
+    "RuntimeProperty::LAST_GAMUT_CONVERSION_LOCATION",
+    "RuntimeProperty::FIRST_GAMUT_CONVERSION_LOCATION",
+    "static IOReturn IOMobileFramebufferLegacy::memcpy_reg(uint32_t *, const uint32_t *, uint32_t)"
+   ],
+   "methods": [
+    {
+     "name": "label_display_settings",
+     "evidence": "label",
+     "note": "panel settings keys ModeBlm/SWSTemp/darkBoot/... (descriptive label)"
+    }
+   ]
+  },
+  {
+   "slot": 305,
+   "target": "0xfffffff005c26b14",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 306,
+   "target": "0xfffffff005c26b30",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 307,
+   "target": "0xfffffff005c26b44",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 308,
+   "target": "0xfffffff005c1fa98",
+   "kind": "own",
+   "strings": [
+    "width",
+    "Global",
+    "height",
+    "swapId",
+    "enabled",
+    "rotation",
+    "completed",
+    "Swap Queue",
+    "Temp Queue",
+    "Pending Swap",
+    "Current Display",
+    "Last Swap Intent",
+    "IOMFB power info",
+    "Last Swaps Array",
+    "Last Swap Layer Width",
+    "Last Swaps Dictionary",
+    "Last Swap Layer Height",
+    "Last Swap Layer Format",
+    "Last Swap Layers Array",
+    "IOMFB power info panel",
+    "Average Written Registers",
+    "Last Swap Layer Surface ID",
+    "Last Swap Completion State",
+    "Last Swap Written Registers",
+    "IOMFB power info controller",
+    "IOMobileFramebufferLegacy.cpp",
+    "Last Swap Layer Allocation Size",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq head %p first->prev != head @%u\" @%s:%d",
+    "virtual void IOMobileFramebufferLegacy::writeDebugInfo_gated(OSDictionary *)",
+    "bool IOMobileFramebufferLegacy::verifyKeepOnScreen_gated(IOMFBSwapIORequest *)"
+   ],
+   "methods": [
+    {
+     "name": "label_swap_info_report",
+     "evidence": "label",
+     "note": "IOReport-style swap state keys (Current Display/Pending Swap/Swap Queue/Last Swaps Array) (descriptive label)"
+    }
+   ]
+  },
+  {
+   "slot": 309,
+   "target": "0xfffffff005c26b58",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 310,
+   "target": "0xfffffff005c26b70",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 311,
+   "target": "0xfffffff005c210d0",
+   "kind": "own",
+   "strings": [
+    "setActive"
+   ],
+   "methods": [
+    {
+     "name": "setActive",
+     "evidence": "string",
+     "note": "property \"setActive\""
+    }
+   ]
+  },
+  {
+   "slot": 312,
+   "target": "0xfffffff005c26b88",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 313,
+   "target": "0xfffffff005c26b9c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 314,
+   "target": "0xfffffff005c26bbc",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 315,
+   "target": "0xfffffff005c26bd4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 316,
+   "target": "0xfffffff005c26bf0",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 317,
+   "target": "0xfffffff005c26c10",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 318,
+   "target": "0xfffffff005c143ec",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 319,
+   "target": "0xfffffff005c12ae8",
+   "kind": "own",
+   "strings": [],
+   "methods": [
+    {
+     "name": "label_canvas_resize",
+     "evidence": "label",
+     "note": "\"IOMFB: resizing canvas: %d %d\" (descriptive label)"
+    }
+   ]
+  },
+  {
+   "slot": 320,
+   "target": "0xfffffff005c14fd4",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 321,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 322,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 323,
+   "target": "0xfffffff005c24bf4",
+   "kind": "own",
+   "strings": [
+    "compatible",
+    "\"%s: layer too large\" @%s:%d",
+    "IOMobileFramebufferLegacy.cpp",
+    "\"%s: arguments may not be null\" @%s:%d",
+    "\"%s Failed to parse registry for device\" @%s:%d",
+    "bool IOMobileFramebufferLegacy::isDevice(char *)",
+    "void IOMobileFramebufferLegacy::getCurrentActiveRegions_gated(uint32_t, const IOMFBRect **, uint32_t *) const"
+   ],
+   "methods": [
+    {
+     "name": "isDevice",
+     "evidence": "signature",
+     "note": "bool ...::isDevice(char *)"
+    },
+    {
+     "name": "getCurrentActiveRegions_gated",
+     "evidence": "string",
+     "note": "getCurrentActiveRegions_gated(uint32_t, const IOMFBRect **)"
+    }
+   ]
+  },
+  {
+   "slot": 324,
+   "target": "0xfffffff005c10e58",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d",
+    "\"%s, fDartActiveCount is zero when disable is specified\" @%s:%d",
+    "IOReturn IOMobileFramebufferLegacy::updateBufferMappingCount_gated(bool)"
+   ],
+   "methods": [
+    {
+     "name": "updateBufferMappingCount_gated",
+     "evidence": "signature",
+     "note": "IOReturn ...::updateBufferMappingCount_gated(bool)"
+    }
+   ]
+  },
+  {
+   "slot": 325,
+   "target": "0xfffffff005c26c2c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 326,
+   "target": "0xfffffff005c26c44",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 327,
+   "target": "0xfffffff005c1d63c",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 328,
+   "target": "0xfffffff005c1e304",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 329,
+   "target": "0xfffffff00770e790",
+   "kind": "pure"
+  },
+  {
+   "slot": 330,
+   "target": "0xfffffff005c11be8",
+   "kind": "own",
+   "strings": [
+    "IOMobileFramebufferLegacy.cpp",
+    "\"Bad tailq elm %p prev->next != elm @%u\" @%s:%d",
+    "\"Bad tailq elm %p next->prev != elm @%u\" @%s:%d",
+    "virtual void IOMobileFramebufferLegacy::clear_up_swap_queue_gated()"
+   ],
+   "methods": [
+    {
+     "name": "clear_up_swap_queue_gated",
+     "evidence": "signature",
+     "note": "virtual void ...::clear_up_swap_queue_gated()"
+    }
+   ]
+  },
+  {
+   "slot": 331,
+   "target": "0xfffffff005c1b480",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 332,
+   "target": "0xfffffff005c1b548",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 333,
+   "target": "0xfffffff005c1b5a0",
+   "kind": "own",
+   "strings": [
+    "surface_complete",
+    "display-complete",
+    "IOSurfaceDisplayTimes",
+    "IOReturn IOMobileFramebufferLegacy::spinner_surface_alloc(IOSurface **)",
+    "void IOMobileFramebufferLegacy::surface_complete(IOMFBDisplayedData *, uint32_t)",
+    "void IOMobileFramebufferLegacy::surface_complete(IOMFBSwapIORequest *, uint32_t, bool)"
+   ],
+   "methods": [
+    {
+     "name": "surface_complete",
+     "evidence": "signature",
+     "note": "void ...::surface_complete(IOMFBDisplayedData *, uint32_t)"
+    },
+    {
+     "name": "spinner_surface_alloc",
+     "evidence": "string",
+     "note": "IOReturn ...::spinner_surface_alloc(IOSurface **)"
+    }
+   ]
+  },
+  {
+   "slot": 334,
+   "target": "0xfffffff005c26c60",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 335,
+   "target": "0xfffffff005c26c70",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 336,
+   "target": "0xfffffff005c1e1d8",
+   "kind": "own",
+   "strings": []
+  },
+  {
+   "slot": 337,
+   "target": "0xfffffff005c26c80",
+   "kind": "own",
+   "strings": [
+    "Data",
+    "function-frame_swap",
+    "function-clpc_enabled"
+   ],
+   "methods": [
+    {
+     "name": "hotPlug_notify",
+     "evidence": "string",
+     "note": "%s: hotPlug_notify(%p, %p, %d)"
+    }
+   ]
+  }
+ ],
+ "cross_version_24A446": {
+  "note": "24A446/21H461 method slots are NOT slot-compatible with 20F66; pure-slot anchors only. See DISPLAY-ABI-8796-20F66.md.",
+  "methods_24A446": {
+   "isMainDisplay": 186,
+   "getDotPitch": 190,
+   "supportedFrameInfo": 216,
+   "getDisplayDimensions": 261,
+   "startHardware": 305,
+   "kickSwapQueue": 307,
+   "completeCurrentSwap": 312,
+   "validateSwap": 313,
+   "getRefreshAttributes": 319,
+   "collectCompletionReports": 358,
+   "applyStateRequest": 375,
+   "create_default_fb_surface": 316,
+   "cancelSwapsAfterTimeout": 366
+  },
+  "methods_21H461": {
+   "isMainDisplay": 184,
+   "getDotPitch": 188,
+   "supportedFrameInfo": 213,
+   "getDisplayDimensions": 249,
+   "startHardware": 288,
+   "kickSwapQueue": 290,
+   "completeCurrentSwap": 295,
+   "validateSwap": 296,
+   "getRefreshAttributes": 301,
+   "collectCompletionReports": 337,
+   "applyStateRequest": 354
+  }
+ }
+}
