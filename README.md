@@ -139,7 +139,9 @@ iOS 16.5 20F66 `kernelcache.decompressed`（不随仓库分发，路径由脚本
 ## 6. 启动镜像（Releases）
 
 仓库不直接存 30 MB 级二进制；全部 21 个真机测试镜像（v7 … v28，共 483 MB）放在
-GitHub Release 附件里，文件名与 SHA256 见 `images/SHA256SUMS` 与 `images/README.md`。
+GitHub Release 附件里：
+<https://github.com/Netfloating/cupid-ios16-progress/releases/tag/boot-images-2026-12-10>，
+文件名与 SHA256 见 `images/SHA256SUMS` 与 `images/README.md`。
 其中最新且已验证最远的是
 `cupid-ios16-boot-v28-ufsprobe.img`（30,056,448 B，
 sha256 `5abaa47330d44b3724bc0c0cadebc87d1a9c5d9044d9e2e3130b08461400dd30`）。

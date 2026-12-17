@@ -1,6 +1,8 @@
 # 启动镜像（Releases 附件）
 
-全部 21 个真机测试镜像（v7 … v28，共 483 MB）不放在 git 历史中，而是作为本仓库 GitHub Release 的附件上传。
+全部 21 个真机测试镜像（v7 … v28，共 483 MB）不放在 git 历史中，而是作为本仓库 GitHub Release
+<https://github.com/Netfloating/cupid-ios16-progress/releases/tag/boot-images-2026-12-10>
+的附件上传。
 
 文件与 `SHA256SUMS` 逐字节一致。除 v9/v11/v28 外均为中间诊断版本；所有镜像都只用于 `fastboot boot` 内存启动。
 
